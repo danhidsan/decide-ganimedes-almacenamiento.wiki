@@ -13,4 +13,4 @@
 
 ## Enlaces de interés
 
-*[Repositorio del Grupo](https://github.com/danhidsan/decide-ganimedes-almacenamiento)
+* [Repositorio del Grupo](https://github.com/danhidsan/decide-ganimedes-almacenamiento)
