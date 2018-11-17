@@ -1,0 +1,1 @@
+En esta pagina se irá añadiendo el diario del grupo, con los acontecimientos mas importantes que vayan ocurriendo durante el desarrollo del proyecto.
