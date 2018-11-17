@@ -5,3 +5,4 @@ En esta pagina se irá añadiendo el diario del grupo, con los acontecimientos m
   * Panel de control de control general, con información en tiempo real, por sexo, por IP, por región, etc. Esto estará relacionado con el subsistema de censo.
   * Edición del voto por parte de los votantes.
   * Realización de backups de votaciones.
+  * Definir despliegue con docker para desarrollo y producción
