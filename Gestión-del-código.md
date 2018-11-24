@@ -49,6 +49,19 @@ Para escribir un cuerpo requeriremos una linea en blanco entre el título y el c
 El pie del commit será opcional. En esta parte deben aparecer los IDs de las incidencias que estan relacionadas con el commit en cuestión.
 
 
+## Gestión del los Pull Request
+
+Una vez se haya terminado una nueva funcionalidad en una rama de funcionalidad, se tendrá que solicitar un pull request para que dicho cambio sea revisado por un encargado. Dicho pull request tendrá que llevar un formato.
+
+Para crear una plantilla de pull request de nuestro grupo de trabajo se ha hecho uso de las facilidades que da Github para generar este tipo de plantilla. Github permite crear un directorio llamado ".github", en el que añadir nuestras plantillas. 
+
+En el caso de los pull request nuestro equipo de trabajo ha añadido un archivo markdown llamado ["pull_request_template.md"](https://github.com/danhidsan/decide-ganimedes-almacenamiento/blob/master/.github/pull_request_template.md). Con este archivo conseguimos que a la hora de realizar un pull request, GitHub nos muestre la plantilla que nosotros hemos generado en la descripción del pull request tal y como se muestra en esta imagen.
+
+![Captura pull request](./images/captura_pull_request.png)
+
+Cada vez que hagamos un pull request, deberemos añadir tambien, a uno o varios revisores, añadir una o mas etiquetas, un proyecto en el caso de que lo hubiera y un milestone en el caso de que lo hubiera.
+
+
 ### Referencias
 
 - [Commit message style guide](http://udacity.github.io/git-styleguide/)
