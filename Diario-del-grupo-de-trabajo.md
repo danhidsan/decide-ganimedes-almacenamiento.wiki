@@ -13,3 +13,10 @@ En esta pagina se irá añadiendo el diario del grupo, con los acontecimientos m
   
   * Se han aceptado las propuestas de cambio sobre el sistema que se había hablado con anterioridad. Ademas se ha dejado claro que será posible introducir nuevas propuestas de cambio.
   * Se ha planificado la defensa del Milestone 1 que tendrá lugar el martes 27 de noviembre
+
+* [27-11-2018] El equipo de trabajo ha asistido a la revisión del Milestone 1
+
+  * El profesor ha validado la documentación que se dispone en la wiki del equipo de trabajo para la gestión de la configuración.
+  * El profesor ha validado las modificaciones que se han propuesto sobre el sistema, pero no ve clara la edición de votos en el sistema. También ha comentado que es posible que necesitemos implementar mas funcionalidad para que podamos alcanzar los requerido en la asignatura.
+
+* [08-12-2018] Se ha creado un entorno de desarrollo con Docker para el equipo de trabajo
