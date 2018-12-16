@@ -22,3 +22,5 @@ En esta pagina se irá añadiendo el diario del grupo, con los acontecimientos m
 * [08-12-2018] Se ha creado un entorno de desarrollo con Docker para el equipo de trabajo
 
 * [16-12-2018] Se ha empezado a trabajar en la funcionalidad de enviar una notificación cuando se ha almacenado el voto.
+
+* [16-12-2018] Se ha propuesto una nueva funcionalidad para compartir por tus redes sociales que se ha participado en una votación.
