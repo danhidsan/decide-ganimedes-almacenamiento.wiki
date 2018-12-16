@@ -20,3 +20,5 @@ En esta pagina se irá añadiendo el diario del grupo, con los acontecimientos m
   * El profesor ha validado las modificaciones que se han propuesto sobre el sistema, pero no ve clara la edición de votos en el sistema. También ha comentado que es posible que necesitemos implementar mas funcionalidad para que podamos alcanzar los requerido en la asignatura.
 
 * [08-12-2018] Se ha creado un entorno de desarrollo con Docker para el equipo de trabajo
+
+* [16-12-2018] Se ha empezado a trabajar en la funcionalidad de enviar una notificación cuando se ha almacenado el voto.
