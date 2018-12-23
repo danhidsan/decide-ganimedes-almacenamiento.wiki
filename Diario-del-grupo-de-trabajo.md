@@ -20,6 +20,16 @@ En esta pagina se irá añadiendo el diario del grupo, con los acontecimientos m
   * El profesor ha validado las modificaciones que se han propuesto sobre el sistema, pero no ve clara la edición de votos en el sistema. También ha comentado que es posible que necesitemos implementar mas funcionalidad para que podamos alcanzar los requerido en la asignatura.
 
 * [08-12-2018] Se ha creado un entorno de desarrollo con Docker para el equipo de trabajo
+  
+* [10-12-2018] Se ha propuesto una nueva funcionalidad: Envio de notificación cuando se ha almacenado el voto. Se ha pensado en dos alternativa:
+  *  Enviar la notificación por correo electrónico. Para esta opción habría que comprobar que se almacena el email del usuario.
+  *  Enviar la notificación a través del panel de django.
+
+* [13-12-2018] Se ha validado el entorno de desarrollo creado con Docker para el equipo de trabajo
+
+* [16-12-2018] Se ha empezado a trabajar en la funcionalidad de enviar una notificación cuando se ha almacenado el voto.
+
+* [16-12-2018] Se ha propuesto una nueva funcionalidad para compartir por tus redes sociales que se ha participado en una votación.
 
 * [21-12-2018] El equipo de trabajo ha asistido a la revisión del Milestone 2.
 
@@ -27,4 +37,4 @@ En esta pagina se irá añadiendo el diario del grupo, con los acontecimientos m
   * El profesor nos ha marcado como ensencial la integración con los demas equipos de trabajo de ganímedes lo antes posible.
   * Por ultimo nos ha incidido en que deberíamos hacer mas uso de la integración continua, tanto con Docker Hub como con Travis. Además nos ha pedido que utilicemos algun mecanismo de despliegue distinto a Heroku.
 
-* [23-12-2018] Se han hecho cambios en la integración continua del proyecto. Ahora se hace uso de Docker Hub integrandolo en Travis CI, de forma que cada vez que se hace un cambio en la rama master se sube una construcción de la imagen decide_web a Docker Hub.  
+* [23-12-2018] Se han hecho cambios en la integración continua del proyecto. Ahora se hace uso de Docker Hub integrandolo en Travis CI, de forma que cada vez que se hace un cambio en la rama master se sube una construcción de la imagen decide_web a Docker Hub.
