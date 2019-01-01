@@ -38,3 +38,6 @@ En esta pagina se irá añadiendo el diario del grupo, con los acontecimientos m
   * Por ultimo nos ha incidido en que deberíamos hacer mas uso de la integración continua, tanto con Docker Hub como con Travis. Además nos ha pedido que utilicemos algun mecanismo de despliegue distinto a Heroku.
 
 * [23-12-2018] Se han hecho cambios en la integración continua del proyecto. Ahora se hace uso de Docker Hub integrandolo en Travis CI, de forma que cada vez que se hace un cambio en la rama master se sube una construcción de la imagen decide_web a Docker Hub.
+
+* [30-12-218] Se ha tenido una reunión con los cordinadores de los demás grupos de Ganímedes con el fin crear una hoja de ruta para la solución de varios problemas obtenidos de la integración entre todos los grupos. Una vez terminada la reunión se ha integrado todos los cambios que hay en el repositorio padre en la rama master de nuestro repositorio decide-ganimedes-almacenamiento
+
