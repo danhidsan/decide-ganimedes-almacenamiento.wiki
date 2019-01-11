@@ -31,8 +31,10 @@ YA HECHO
 ## Gestión de depuración
 
 ## Gestión del código fuente
+YA HECHO
 
 ## Gestión de la construcción e integración continua
+YA HECHO
 
 ## Gestión de liberaciones, despliegue y entregas
 
