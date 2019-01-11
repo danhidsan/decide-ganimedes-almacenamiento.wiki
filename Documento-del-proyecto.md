@@ -50,7 +50,7 @@ Una vez que confirmamos el registro nos logeamos en nuestra cuenta de PyCharm pa
 ![image](https://i.imgur.com/0UZAMYv.jpg)
 
 Cuando tenemos nuestra licencia abrimos PyCharm para introducirla y registrar nuestro producto.En la pestaña Help, luego en Register y ya tendríamos el producto registrado.
-![image](https://i.imgur.com/35Uqum7.jpg)
+![image](https://i.imgur.com/pjK8A7Q.jpg)
 
 ## Gestión de incidencias
 YA HECHO
