@@ -16,6 +16,11 @@
 * [Repositorio del Grupo](https://github.com/danhidsan/decide-ganimedes-almacenamiento)
 
 ## Resumen
+En el trabajo llevado a cabo por Decide Ganimedes Almacenamiento se ha gestionado todo lo relacionado con la base de datos que ya estaba implementada en el sistema, así como la nueva base de datos que ha sido implementada.
+Se han llevado a cabo mejoras como:
+* La implementación de llamadas API por la que se realizan consultas mediante el método GET al modulo store y se devuelve los datos solicitados.
+* Se ha implementado la funcionalidad de poder realizar backups de la base de datos.
+* Implementación de una nueva base de datos NoSQL como es MongoDB trabajando simultáneamente con PostgreSQL.
 
 ## Introducción y contexto
 
