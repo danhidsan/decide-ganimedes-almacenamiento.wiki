@@ -50,11 +50,6 @@ Sólo queda seguir los pasos del instalador hasta que finalice su instalación.
 Para ejecutar PyCharm ejecutamos el comando:
 `sudo su charm`
 
-
-
-![image](https://i.imgur.com/35Uqum7.jpg)
-
-![image](https://i.imgur.com/35Uqum7.jpg)
 ###  Instalación licencia PyCharm 2018.3 (Professional Edition)
 Lo primero será obtener una licencia con la cuenta de la universidad de Sevilla para poder usar PyCharm en su versión Professional rellenando este formulario:
 
