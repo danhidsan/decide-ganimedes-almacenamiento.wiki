@@ -36,7 +36,11 @@ En cuanto a los sistemas operativos:
 | [Jiménez Vega María](https://github.com/marjimveg1)         | Ubuntu 18.04.1 LTS              |
 | [RGarcía Gallego Júlia](https://github.com/julgargal)         | Ubuntu 18.04.1 LTS              |
 
+###  Instalación PyCharm 2018.3 (Professional Edition)
+Lo primero será obtener una licencia con la cuenta de la universidad de Sevilla para poder usar PyCharm en su versión Professional rellenando este formulario:
 
+
+![Texto alternativo]()
 ## Gestión de incidencias
 YA HECHO
 
