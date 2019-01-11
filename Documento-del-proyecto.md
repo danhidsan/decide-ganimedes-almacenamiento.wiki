@@ -25,6 +25,16 @@ Se han llevado a cabo mejoras como:
 ## Introducción y contexto
 
 ## Descripción del sistema
+Decide Ganimedes Almacenamiento es una aplicación web desarrollada en lenguaje Python bajo el framework de Django enfocado a realizar votaciones. La aplicación se constituye por varios módulos independientes interconectados entre sí.
+![image](https://i.imgur.com/jlC7VmX.jpg)
+* Base: Implementa funcionalidades comunes.
+* Authentication: Mediante el que los usuarios pueden autenticarse.
+* Census: Relacionado con el módulo de authentication y guarda quién puede votar y quién ha votado.
+* Voting: Implementa la definición de las votaciones.
+* Booth: Cabina de votación donde entrará el votante para emitir su voto.
+* Mixnet: Encargada de la parte de criptografía.
+* Postprocesado: Con los números obtenidos en el recuento se genera un resultado coherente.
+* Visualización: Visualizador de los datos emitidos por postprocesado.
 
 ## Planificación del proyecto
 
