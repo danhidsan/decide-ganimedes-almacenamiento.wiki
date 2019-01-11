@@ -24,7 +24,7 @@
 ## Planificación del proyecto
 
 ## Entorno de desarrollo
-
+El entorno de desarrollo elegido ha sido 
 ## Gestión de incidencias
 YA HECHO
 
