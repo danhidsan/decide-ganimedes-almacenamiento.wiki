@@ -14,3 +14,30 @@
 ## Enlaces de interés
 
 * [Repositorio del Grupo](https://github.com/danhidsan/decide-ganimedes-almacenamiento)
+
+## Resumen
+
+## Introducción y contexto
+
+## Descripción del sistema
+
+## Planificación del proyecto
+
+## Entorno de desarrollo
+
+## Gestión de incidencias
+YA HECHO
+
+## Gestión de depuración
+
+## Gestión del código fuente
+
+## Gestión de la construcción e integración continua
+
+## Gestión de liberaciones, despliegue y entregas
+
+## Mapa de herramientas
+
+## Ejercicio de propuesta de cambio
+
+## Conclusiones y trabajo futuro
