@@ -24,7 +24,19 @@
 ## Planificación del proyecto
 
 ## Entorno de desarrollo
-El entorno de desarrollo elegido ha sido 
+El entorno de desarrollo elegido ha sido PyCharm 2018.3 (Professional Edition) en la build #PY-183.4284.139 con la licencia de la Universidad de Sevilla.
+* [PyCharm 2018](https://www.jetbrains.com/pycharm/download/download-thanks.html)
+
+En cuanto a los sistemas operativos:
+
+| Integrante        | Sistema Operativo |
+| ----------------- | ----------------- |
+| [Hidalgo Sánchez Noriega, Daniel](https://github.com/danhidsan)            | macOS High Sierra 10.13.6 |
+| [Rodríguez Pérez Jośe Joaquín](https://github.com/joaquinperez94)         | Kubuntu 18.10              |
+| [Jiménez Vega María](https://github.com/marjimveg1)         | Ubuntu 18.04.1 LTS              |
+| [RGarcía Gallego Júlia](https://github.com/julgargal)         | Ubuntu 18.04.1 LTS              |
+
+
 ## Gestión de incidencias
 YA HECHO
 
