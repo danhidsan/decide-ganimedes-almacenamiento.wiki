@@ -37,6 +37,22 @@ Decide Ganimedes Almacenamiento es una aplicación web desarrollada en lenguaje 
 * Visualización: Visualizador de los datos emitidos por postprocesado.
 
 ## Planificación del proyecto
+Con respecto a la planificación se han tenido en cuenta las distintas ponderaciones que cada integrante del grupo había elegido para el proyecto:
+| Integrante        | Nivel Implicación |
+| ----------------- | ----------------- |
+| [Hidalgo Sánchez Noriega, Daniel](https://github.com/danhidsan)            | 70% |
+| [Rodríguez Pérez Jośe Joaquín](https://github.com/joaquinperez94)         | 65%            |
+| [Jiménez Vega María](https://github.com/marjimveg1)         | 55%             |
+| [RGarcía Gallego Júlia](https://github.com/julgargal)         | 55%             |
+
+Además de ello para el reparto de tareas se ha usado el propio [tablero Kanban](https://github.com/danhidsan/decide-ganimedes-almacenamiento/projects/1) que nos proporciona github y en donde se pueden observar varias columnas:
+* To Do: Columna donde se encuentra todas las tareas por realizar.
+* In Progress: Especifica aquellas tareas que se encuentran en proceso.
+* Pending Revision: Una vez una tarea se finaliza pasa a esta columna donde debe de ser revisada por al menos un miembro del equipo.
+* Done: Si una tarea pasa la revisión pasa a finalizada.
+* Archived: Contiene tareas que no se han podido implementar o se decidió que no se implementasen.
+
+
 
 ## Entorno de desarrollo
 El entorno de desarrollo elegido ha sido PyCharm 2018.3 (Professional Edition) en la build #PY-183.4284.139 con la licencia de la Universidad de Sevilla.
