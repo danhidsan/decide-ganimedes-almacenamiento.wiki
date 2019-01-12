@@ -37,13 +37,13 @@ Decide Ganimedes Almacenamiento es una aplicación web desarrollada en lenguaje 
 * Visualización: Visualizador de los datos emitidos por postprocesado.
 
 ## Planificación del proyecto
-Con respecto a la planificación se han tenido en cuenta las distintas ponderaciones que cada integrante del grupo había elegido para el proyecto:
+Con respecto a la planificación se han tenido en cuenta las distintas ponderaciones que cada integrante del grupo había elegido para el proyecto:  
 | Integrante        | Nivel Implicación |
 | ----------------- | ----------------- |
-| [Hidalgo Sánchez Noriega, Daniel](https://github.com/danhidsan)            | 70% |
-| [Rodríguez Pérez Jośe Joaquín](https://github.com/joaquinperez94)         | 65%            |
-| [Jiménez Vega María](https://github.com/marjimveg1)         | 55%             |
-| [RGarcía Gallego Júlia](https://github.com/julgargal)         | 55%             |
+| [Hidalgo Sánchez Noriega, Daniel](https://github.com/danhidsan)        | 70% |
+| [Rodríguez Pérez Jośe Joaquín](https://github.com/joaquinperez94)      | 65% |
+| [Jiménez Vega María](https://github.com/marjimveg1)                    | 55% |
+| [RGarcía Gallego Júlia](https://github.com/julgargal)                  | 55% |
 
 Además de ello para el reparto de tareas se ha usado el propio [tablero Kanban](https://github.com/danhidsan/decide-ganimedes-almacenamiento/projects/1) que nos proporciona github y en donde se pueden observar varias columnas:
 * To Do: Columna donde se encuentra todas las tareas por realizar.
@@ -63,7 +63,7 @@ En cuanto a los sistemas operativos:
 | Integrante        | Sistema Operativo |
 | ----------------- | ----------------- |
 | [Hidalgo Sánchez Noriega, Daniel](https://github.com/danhidsan)            | macOS High Sierra 10.13.6 |
-| [Rodríguez Pérez Jośe Joaquín](https://github.com/joaquinperez94)         | Kubuntu 18.10              |
+| [Rodríguez Pérez Jośe Joaquín](https://github.com/joaquinperez94)          | Kubuntu 18.10              |
 | [Jiménez Vega María](https://github.com/marjimveg1)         | Ubuntu 18.04.1 LTS              |
 | [RGarcía Gallego Júlia](https://github.com/julgargal)         | Ubuntu 18.04.1 LTS              |
 
