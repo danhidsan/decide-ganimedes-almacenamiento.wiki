@@ -53,7 +53,7 @@ En cuanto a los sistemas operativos:
 
 ###  Instalación PyCharm 2018.3 (Professional Edition)
 Para la instalación de PyCharm seleccionamos download de la versión profesional:
-![image](https://i.imgur.com/z2SA4gP.jpg)
+![image](https://i.imgur.com/Z9BIJTV.jpg)
 
 Una vez descargado lo extraemos con el comando:
 `tar -xvzf pycharm-professional-2018.3.3.tar.gz`
