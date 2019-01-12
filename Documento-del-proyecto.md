@@ -38,6 +38,7 @@ Decide Ganimedes Almacenamiento es una aplicación web desarrollada en lenguaje 
 
 ## Planificación del proyecto
 Con respecto a la planificación se han tenido en cuenta las distintas ponderaciones que cada integrante del grupo había elegido para el proyecto:  
+
 | Integrante        | Nivel Implicación |
 | ----------------- | ----------------- |
 | [Hidalgo Sánchez Noriega, Daniel](https://github.com/danhidsan)        | 70% |
