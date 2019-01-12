@@ -111,6 +111,20 @@ YA HECHO
 
 ## Mapa de herramientas
 
+![imagen](./images/tools.jpg)
+
+Para explicar el mapa de herramientas, empezaremos por referirnos a los artefactos que estan mas en local y terminaremos explicando los artefactos que usamos en el Cloud.
+
+- **Codigo fuente de Decide:** es la carpeta local en la que se encuentra nuestro código fuente almacenado dentro de nuestro equipo.
+- **Entorno de desarrollo con Docker:** Con este entorno tendríamos una de las formas para ejecutar nuestro código en local. Este entorno de desarrollo se utilizaría tal y como se explica en el apartado "Entorno de desarrollo" de este documento.
+- **Entorno de desarrollo con Django:** Sería la segunda forma de ejecutar el código de Decide en nuestra máquina local. Este entorno se usaría tal y como se explica en el apartado "Entorno de desarrollo" de este documento.
+- **Entorno de desarrollo local:** Con este artefacto nos referimos a los IDEs o herramientas que hemos usado para escribir el código de Decide. Según la preferencia del desarrollador, hemos elgido dos IDEs, Visual Studio Code y PyCharm.
+- **GitHub:** El código del equipo de trabajo es compartido en "GitHub" usando la herramienta "Git". La forma en la que se comparte este código se explica en el apartado "Gestión del código fuente" de este documento.
+- **Travis CI:** Travis ha sido usado para dos propósitos. El primero, ejecutar los test unitarios generados por equipo de trabajo y en segundo lugar, para generar las release de nuestro proyecto y subirlas a GitHub. Travis esta conectado GitHub a través de un "web hook", de esta forma, cada vez que hacemos "push" en nuestra rama "master" GitHub avisa a Travis y este ejecuta de forma automatica los test y despliega la nueva release en GitHub.
+- **Docker Hub:** Aunque no hacemos uso de Docker en producción, se ha decidido utilizar Docker Hub para tener alojada una imagen de Decide. Al igual que Travis, Docker Hub esta conectado con GitHub a través de un "webhook", de forma que cada vez que hacemos un cambio en la rama "master" se genera una nueva imagen de Decide en Docker Hub.
+- **Heroku:** Heroku es utilizado para desplegar el sistema. Como las demas herramientas, esta relacionado con GitHub a través de un "web hook". Como se ha mencionado antes, al haber un cambio en "master" Heroku realiza un despliegue en producción de nuestro sistema.
+
+
 ## Ejercicio de propuesta de cambio
 
 ## Conclusiones y trabajo futuro
