@@ -52,7 +52,7 @@ En cuanto a los sistemas operativos:
 | [RGarcía Gallego Júlia](https://github.com/julgargal)         | Ubuntu 18.04.1 LTS              |
 
 ###  Instalación PyCharm 2018.3 (Professional Edition)
-Para la instalación de PyCharm seleccionamos download de la versión profesional:
+Para la instalación de PyCharm seleccionamos download en el link de descarga [Link Descarga](https://www.jetbrains.com/pycharm/download/#section=linux) de la versión profesional como se ve en la imágen:
 ![image](https://i.imgur.com/Z9BIJTV.jpg)
 
 Una vez descargado lo extraemos con el comando:
