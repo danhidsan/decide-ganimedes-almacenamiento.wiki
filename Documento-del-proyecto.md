@@ -46,7 +46,7 @@ Con respecto a la planificación se han tenido en cuenta las distintas ponderaci
 | [Jiménez Vega María](https://github.com/marjimveg1)                    | 55% |
 | [RGarcía Gallego Júlia](https://github.com/julgargal)                  | 55% |
 
-Además de ello para el reparto de tareas se ha usado el propio [tablero Kanban](https://github.com/danhidsan/decide-ganimedes-almacenamiento/projects/1) que nos proporciona github y en donde se pueden observar varias columnas:
+Una vez sabíamos qué implicación tenía cada integrante, el reparto de tareas se ha ido usando es el propio [tablero Kanban](https://github.com/danhidsan/decide-ganimedes-almacenamiento/projects/1) que nos proporciona github y en donde se pueden observar varias columnas:
 * To Do: Columna donde se encuentra todas las tareas por realizar.
 * In Progress: Especifica aquellas tareas que se encuentran en proceso.
 * Pending Revision: Una vez una tarea se finaliza pasa a esta columna donde debe de ser revisada por al menos un miembro del equipo.
