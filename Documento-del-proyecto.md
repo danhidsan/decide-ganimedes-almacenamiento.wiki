@@ -22,9 +22,9 @@
 
 ## Miembros del grupo
 
-- García Gallego, Julia:
+- García Gallego, Julia: 3
 - Hidalgo Sanchez-Noriega, Daniel: 5
-- Jiménez Vega, María:
+- Jiménez Vega, María: 3
 - Rodriguez Pérez, Jose Joaquin: 4
 
 ## Enlaces de interés
