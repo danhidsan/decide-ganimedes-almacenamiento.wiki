@@ -221,6 +221,7 @@ Para asegurarnos de ello ejecutamos los comandos:
 
 Cuando ya tenemos nuestra rama creada podemos empezar a trabajar en la solución.  
 **1.** Descargamos mongodb desde la página oficial.  
+
     [https://www.mongodb.com/download-center/community](url)  
 
 **2.** Extraemos mongoDB y lo instalamos.  
