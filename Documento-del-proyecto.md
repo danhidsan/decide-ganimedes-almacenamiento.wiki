@@ -315,7 +315,7 @@ Robo3T debería de quedar como se muestra en la imágen.
 
 **4.** Instalamos conector djongo.
 
-    pip install djongo
+    $ pip install djongo
 
 **5.** Clase Router
 Para implementar mongoDB simultáneamente con postgreSQL, tendremos que configurar un router para que atienda todas las llamadas que se hagan al modulo store, mientras los demás módulos seguirán trabajando con postgreSQL.
@@ -361,7 +361,7 @@ class StoreDBRouter(object):
 **6.** Configuración ficheros settings
 En settings.py añadimos la base de datos MongoDB además de la de postreSQL:
 
-```
+```python
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
@@ -375,11 +375,13 @@ DATABASES = {
 
 Además debemos de añadir:
 
-    DATABASE_ROUTERS = ['store.dbRouter.StoreDBRouter']
+```python
+DATABASE_ROUTERS = ['store.dbRouter.StoreDBRouter']
+```
 
 En local_settings.py también ponemos lo que hemos puesto en el settings.py
 
-```
+```python
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
@@ -393,12 +395,12 @@ DATABASES = {
 
 **7.** Realizamos la migración de la base datos:
 
-    python3 manage.py makemigrations
-    python3 manage.py migrate
+    $ python3 manage.py makemigrations
+    $ python3 manage.py migrate
 
 Para migrar la base de datos en una base de datos específica además de los comandos anteriores hay que usar un comando específico:
 
-    python manage.py migrate --database=mongo
+    $ python manage.py migrate --database=mongo
 
 Una vez que hemos migrado ambas bases de datos, desde robo3T debería de quedarnos así:
 
@@ -406,12 +408,12 @@ Una vez que hemos migrado ambas bases de datos, desde robo3T debería de quedarn
 
 **8.** Creamos un usuario para poder logearnos en el panel admin de Django.
 
-    python3 manage.py createsuperuser
+    $ python3 manage.py createsuperuser
 
 **9.** Testeamos que el sistema funcione correctamente
 Nos logeamos en el panel de administrador de django.
 
-    python manage.py runserver
+    $ python manage.py runserver
 
 Desde el panel de administración de django creamos:
 * Un usuario.
