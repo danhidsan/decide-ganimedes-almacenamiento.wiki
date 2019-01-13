@@ -242,7 +242,7 @@ Para consultar toda la información realacionada con la gestión del despliegue 
 ![imagen](./images/tools.jpg)  
 _Figura 4. Estructura del mapa herramientas_    
 
-Para explicar el mapa de herramientas(Figura 4), empezaremos por referirnos a los artefactos que estan en local y terminaremos explicando los artefactos que usamos en el Cloud.
+Para explicar el mapa de herramientas( _Figura 4_ ), empezaremos por referirnos a los artefactos que estan en local y terminaremos explicando los artefactos que usamos en el Cloud.
 
 - **Codigo fuente de Decide:** es la carpeta local en la que se encuentra nuestro código fuente almacenado dentro de nuestro equipo.
 - **Entorno de desarrollo con Docker:** Con este entorno tendríamos una de las formas para ejecutar nuestro código en local. Este entorno de desarrollo se utilizaría tal y como se explica en el apartado "Entorno de desarrollo" de este documento.
@@ -270,7 +270,7 @@ El primer paso para resolver el ejercicio será crear una incidencia como se pue
 ![imagen](https://i.imgur.com/6oYTclD.png)  
 _Figura 5. Creación de una issue_    
 
-Una vez creada la incidencia habrá que añadirla al tablero kanba de gitHub como se puee ver en la _Figura 6_ para más tarde establecerla como en proceso.
+Una vez creada la incidencia habrá que añadirla al tablero kanba de gitHub como se puede ver en la _Figura 6_ para más tarde establecerla como en proceso.
 Para añadirla al tablero tendremos que irnos a la pestaña Projects, en esta pestaña veremos una opción de **Add cards** , donde podremos ver nuestra issue creada y tendremos que arrastrarla a la columna **In Progress** .
 
 ![imagen](https://i.imgur.com/voRqBIC.png)  
