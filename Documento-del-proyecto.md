@@ -194,6 +194,12 @@ Para explicar el mapa de herramientas, empezaremos por referirnos a los artefact
 
 
 ## 12. Ejercicio de propuesta de cambio
+Para la ejecución del ejercicio propuesto será necesario tener configurado el entorno de desarrollo tal y como se explica en dicho apartado.
+
+###Ejercicio propuesto
+Implementar en el sistema base de decide el almacenamiento de votos en una base de datos NoSQL como es mongoDB.
+
+#### Paso 1. Abrir una incidencia
 
 ## 13. Conclusiones y trabajo futuro
 Como conclusiones por parte de los integrantes del grupo de trabajo durante el desarrollo podemos decir que:
