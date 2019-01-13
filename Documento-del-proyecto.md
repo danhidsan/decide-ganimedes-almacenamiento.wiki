@@ -426,6 +426,11 @@ Comprobamos por ejemplo que la colección **auth_user** continua vacía ya que l
 
 ![imagen](https://i.imgur.com/fqNtcxS.png)
 
+**10.** Creación del pull request 
+Esto es necesario ara que el coordinador testee la issue y así pueda comprobar que funciona correctamente para luego mergearla con master y así subirla al repositorio padre.
+
+****************************** AQUI HACEMOS REFERENCIA A CÓMO SE CREA EL PULL REQUEST EN GESTIÓN DE CÓDIGO.
+
 ## 13. Conclusiones y trabajo futuro
 
 Como conclusiones por parte de los integrantes del grupo de trabajo durante el desarrollo podemos decir que:
