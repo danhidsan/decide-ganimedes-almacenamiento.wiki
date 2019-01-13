@@ -111,7 +111,7 @@ Este repositorio se compone de dos ficheros:
 
 - **Dockerfile:** El fichero Dockerfile es el encargado de la construcción de la imagen de Decide, instalando todas las dependencias necesarias.
 - **docker-compose.yml:** Para la ejecución de nuestro sistema de decide era necesario la ejecución de dos bases de datos, a parte de la ejecución del código fuente. Con el fín de no estar gestionando cada imagen y cada contenedor por separado, se decidió utilizar docker compose, de forma que podíamos orquestar los contenedores necesarios de una forma mas simple.
-- **README.md:** En este documento se detallará información de ejecución de los contenedores y de estructura de los ficheros comentados anteriormente.
+- **README.md:** En este documento se detallará información de ejecución de los contenedores y de los posibles comandos a ejecutar despues de ejecutar los diferentes contenerdores del entorno de de desarrollo.
 
 #### Entorno de ejecución con Django
 
@@ -164,15 +164,33 @@ Para ejecutar los test unitarios de nuestra aplicación habrá que ejecutar el s
 
     ./manage.py test
 
+### Entorno de edición de código fuente
+
+Para la edición del código fuente no se han seleccionado ninguna herramienta en concreto, y se ha dejado a elección del desarrollador. Aunque no nos hayamos decantado por alguna herramienta, si que se ha recomendado dos herramientas para desarrollar en Python.
+
+**1.** **PyCharm:** Es uno de los entornos de desarrollo más completos para Python. Es parte del suite de herramientas de programación ofrecidas por JetBrains, que cuenta con entornos para construir código en distintos idiomas como PHP, Ruby, C y Java. Para mas información sobre la herramienta y su Descargar entrar en la [pagina oficial](https://www.jetbrains.com/pycharm/) de JetBrains.
+**2.** **Visual Studio Code:** Visual Studio Code es un editor de código fuente desarrollado por Microsoft para Windows , Linux y macOS. Incluye soporte para la depuración, control integrado de Git , resaltado de sintaxis, finalización inteligente de código, fragmentos y refactorización de código. Además, es un IDE muy personalizable, pudiendo instalar diferentes temas y plugins desarrollados por la comunidad de desarrollo. Para mas información sobre la herramienta y su descarga acceder a la [pagina oficial]([pagina oficial](https://code.visualstudio.com/) de Visual Studio Code.
+
+### Entorno para la gestión de las bases de datos
+
+Aunque la gestión de las bases de datos también debe ir ajustada a las preferencias del desarrollador, desde nuestro equipo de trabajo se han selecionado 2 herramientas como recomendación.
+
+**1.** **Robo3T:** Para la gestión de bases de datos MongoDB. Anteriormente llamado RoboMongo, Robo3T es una gestor visual de bases de datos no relacionales con MongoDB, en el cual vamos a poder manipular todas nuestras colecciones y documentos. Para mas información sobre la herramienta y su descarga acceder a la [pagina oficial]([pagina oficial](https://robomongo.org/) de Robo3T
+
+**1.** **DataGrip:** Para la gestión de bases de datos relacionales. Es un IDE unicamente dedicado a la gestión de bases de datos relacionales, creado por la empresa JetBrains para los profesionales de las bases de datos SQL.  Para mas información sobre la herramienta y su descarga acceder a la [pagina oficial]([pagina oficial](https://www.jetbrains.com/datagrip/) de JetBrains.
+
 ## 6. Gestión de incidencias
+
 YA HECHO
 
 ## 7. Gestión de depuración
 
 ## 8. Gestión del código fuente
+
 YA HECHO
 
 ## 9. Gestión de la construcción e integración continua
+
 YA HECHO
 
 ## 10. Gestión de liberaciones, despliegue y entregas
@@ -194,14 +212,9 @@ Para explicar el mapa de herramientas, empezaremos por referirnos a los artefact
 
 
 ## 12. Ejercicio de propuesta de cambio
-Para la ejecución del ejercicio propuesto será necesario tener configurado el entorno de desarrollo tal y como se explica en dicho apartado.
-
-###Ejercicio propuesto
-Implementar en el sistema base de decide el almacenamiento de votos en una base de datos NoSQL como es mongoDB.
-
-#### Paso 1. Abrir una incidencia
 
 ## 13. Conclusiones y trabajo futuro
+
 Como conclusiones por parte de los integrantes del grupo de trabajo durante el desarrollo podemos decir que:
 * Nunca hemos tenido que gestionar código de manera organizada y siguiendo unas pautas, es por ello que al principio nos costó dejar los hábitos de malas prácticas adoptados durante todos estos años en la carrera.
 * El nivel de git de la mayoría de los integrantes era nulo, siempre se había trabajado con herramientas visuales la gestión de código, por tanto,se ha encontrado la dificultad en, una vez realizada la mejora de un método,subirla a gitHub mediante la herramienta git.
