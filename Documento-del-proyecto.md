@@ -51,7 +51,7 @@ Las copias de seguridad de base de datos también son un punto muy importante en
 
 ## 3. Descripción del sistema
 
-Decide Ganimedes Almacenamiento es una aplicación web desarrollada en lenguaje Python bajo el framework de Django enfocado a realizar votaciones. La aplicación se constituye por varios módulos independientes interconectados entre sí como se puede ver en la Figura 1.
+Decide Ganimedes Almacenamiento es una aplicación web desarrollada en lenguaje Python bajo el framework de Django enfocado a realizar votaciones. La aplicación se constituye por varios módulos independientes interconectados entre sí como se puede ver en la _Figura 1_.
 ![image](https://i.imgur.com/jlC7VmX.jpg)  
 _Figura 1: Esquema de los módulos del sistema Decide_   
 
@@ -136,7 +136,8 @@ Durante el comienzo del proyecto algunos integrantes del grupo tuvieron bastante
 
 Como este entorno de desarrollo iba a ser utilizada a elección del desarrollador, no se ha incluido en el repositorio de código de Decide, con el fin de evitar conflictos a la hora de integrarnos con los demas grupos. Por tanto, se decidió subir el entorno a un repositorio a parte llamado [decide-docker-dev-enviroment](https://github.com/danhidsan/decide-docker-dev-enviroment).
 
-![Repositorio Entorno de desarrollo](./images/docker-dev.png)
+![Repositorio Entorno de desarrollo](./images/docker-dev.png)  
+_Figura 1. Estructura repositorio llamado decide-docker-dev-enviroment._    
 
 Este repositorio se compone de dos ficheros:
 
