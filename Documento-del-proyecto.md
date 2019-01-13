@@ -149,7 +149,14 @@ Para explicar el mapa de herramientas, empezaremos por referirnos a los artefact
 ## 12. Ejercicio de propuesta de cambio
 
 ## 13. Conclusiones y trabajo futuro
-Como conclusiones por 
+Como conclusiones por parte de los integrantes del grupo de trabajo durante el desarrollo podemos decir que:
+* Nunca hemos tenido que gestionar código de manera organizada y siguiendo unas pautas, es por ello que al principio nos costó dejar los hábitos de malas prácticas adoptados durante todos estos años en la carrera.
+* El nivel de git de la mayoría de los integrantes era nulo, siempre se había trabajado con herramientas visuales la gestión de código, por tanto,se ha encontrado la dificultad en, una vez realizada la mejora de un método,subirla a gitHub mediante la herramienta git.
+* Nunca habíamos trabajado en un proyecto ya desarrollado y que no fuera por nosotros,y tampoco en la tecnología django, entonces se han necesitado muchas horas de trabajo a la lectura de documentación acerca de django y sobre todo en entender como funcionaba el sistema decide.
+* Todos los integrantes ya hemos realizado trabajos en grupos prácticamente desde primer curso del grado, entonces no nos ha resultado complicado gestionarnos y comunicarnos entre nosotros.
+
 Como trabajo futuro se propone la realización de las siguientes funcionalidades:
 * Integración por completo en el sistema de una base de datos NoSQL como es mongoDB.
+* Enviar notificación al usuario cuando se almacene su voto (No realizada por falta de tiempo). [link issue](https://github.com/danhidsan/decide-ganimedes-almacenamiento/issues/13)
+* 
 
