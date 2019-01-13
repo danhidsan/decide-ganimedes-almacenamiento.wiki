@@ -73,16 +73,25 @@ Con respecto a la planificación se han tenido en cuenta las distintas ponderaci
 | [Jiménez Vega María](https://github.com/marjimveg1)                    | 55% |
 | [RGarcía Gallego Júlia](https://github.com/julgargal)                  | 55% |
 
-Una vez sabíamos qué implicación tenía cada integrante, el reparto de tareas se ha ido usando es el propio [tablero Kanban](https://github.com/danhidsan/decide-ganimedes-almacenamiento/projects/1) que nos proporciona github y en donde se pueden observar varias columnas:
--To Do: Columna donde se encuentra todas las tareas por realizar.
--In Progress: Especifica aquellas tareas que se encuentran en proceso.
--Pending Revision: Una vez una tarea se finaliza pasa a esta columna donde debe de ser revisada por al menos un miembro del equipo.
--Done: Si una tarea pasa la revisión pasa a finalizada.
--Archived: Contiene tareas que no se han podido implementar o se decidió que no se implementasen.
+Para el reparto de tareas se ha usado las propias "issues" que nos proporciona GitHub. Además,por haber utilizado el sistema de incidencias de GitHub, este te proporciona otra herramienta para gestionar las incidencias en forma de tablero kanban.
+
+[Tablero del proyecto](https://github.com/danhidsan/decide-ganimedes-almacenamiento/projects/1).
+
+El tablero contendrá las siguiente columnas para organizar las incidencias:
+
+- To Do: Columna donde se encuentra todas las incidencias a realizar.
+
+- In Progress: Especifica aquellas incidencias que se encuentran en proceso.
+
+- Pending Revision: Una vez una incidencia se finaliza pasa a esta columna donde debe de ser revisada por al menos un miembro del equipo.
+
+- Done: Si la incidencia pasa la revisión debe ser pasada a finalizada.
+
+- Archived: Contiene las incidencias que no se han podido implementar o se ha decidido no implementar.
 
 ## 5. Entorno de desarrollo
 
-Como el entorno de trabajo de los integrantes del equipo de trabajo es algo mas gusto de cada desarrollador, hemos propuesto diferentes alternativas en las herramientas que hemos utilizado.
+Como el entorno de trabajo de los integrantes del equipo de trabajo es algo mas gusto de cada desarrollador, hemos propuesto diferentes alternativas en las herramientas a utilizar.
 
 ### Sistema operativo
 
@@ -199,7 +208,7 @@ YA HECHO
 
 ![imagen](./images/tools.jpg)
 
-Para explicar el mapa de herramientas, empezaremos por referirnos a los artefactos que estan mas en local y terminaremos explicando los artefactos que usamos en el Cloud.
+Para explicar el mapa de herramientas, empezaremos por referirnos a los artefactos que estan en local y terminaremos explicando los artefactos que usamos en el Cloud.
 
 - **Codigo fuente de Decide:** es la carpeta local en la que se encuentra nuestro código fuente almacenado dentro de nuestro equipo.
 - **Entorno de desarrollo con Docker:** Con este entorno tendríamos una de las formas para ejecutar nuestro código en local. Este entorno de desarrollo se utilizaría tal y como se explica en el apartado "Entorno de desarrollo" de este documento.
