@@ -115,36 +115,6 @@ Este repositorio se compone de dos ficheros:
 
 #### Entorno de ejecución con Django
 
-### Instalación PyCharm 2018.3 (Professional Edition)
-
-Para la instalación de PyCharm seleccionamos download en el link de descarga [Link Descarga](https://www.jetbrains.com/pycharm/download/#section=linux) de la versión profesional como se ve en la imágen:
-![image](https://i.imgur.com/Z9BIJTV.jpg)
-
-Una vez descargado lo extraemos con el comando:   
-`tar -xvzf pycharm-professional-2018.3.3.tar.gz`
-
-Tras extraerlo instalamos el archivo deb que queda al descomprimirlo con el comando:  
-`sudo dpkg -i nombre_paquete.deb`
-
-Sólo queda seguir los pasos del instalador hasta que finalice su instalación. 
-Para ejecutar PyCharm ejecutamos el comando:  
-`sudo su charm`
-
-### 5.2 Instalación licencia PyCharm 2018.3 (Professional Edition)
-
-Lo primero será obtener una licencia con la cuenta de la universidad de Sevilla para poder usar PyCharm en su versión Professional rellenando este formulario:
-
-![image](https://i.imgur.com/35Uqum7.jpg)
-
-Revisamos el correo para confirmar nuestro registro:
-![image](https://i.imgur.com/z2SA4gP.jpg)
-
-Una vez que confirmamos el registro nos logeamos en nuestra cuenta de PyCharm para obtener la licencia pinchando en el botón download.
-![image](https://i.imgur.com/0UZAMYv.jpg)
-
-Cuando tenemos nuestra licencia abrimos PyCharm para introducirla y registrar nuestro producto.En la pestaña Help, luego en Register y ya tendríamos el producto registrado.
-![image](https://i.imgur.com/pjK8A7Q.jpg)
-
 ## 6. Gestión de incidencias
 YA HECHO
 
