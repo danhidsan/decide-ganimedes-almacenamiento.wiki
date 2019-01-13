@@ -209,9 +209,17 @@ El primer paso para resolver el ejercicio será crear una incidencia donde quede
 ![imagen](https://i.imgur.com/6oYTclD.png)
 
 Una vez creada la incidencia habrá que añadirla al tablero kanban de gitHub para más tarde establecerla como en proceso.
-Para añadirla al tablero tendremos que irnos a la pestaña Projects, en esta pestaña veremos una opción de cards, donde
+Para añadirla al tablero tendremos que irnos a la pestaña Projects, en esta pestaña veremos una opción de **Add cards** , donde podremos ver nuestra issue creada y tendremos que arrastrarla a la columna **In Progress** .
 
-#### Paso 1. Abrir una incidencia
+![imagen](https://i.imgur.com/voRqBIC.png)
+
+#### Paso 2. Implementación de la solución
+Una vez la issue se encuentra en la columna **In Progress** ya podemos empezar a trabajar en su solución y lo primero que tendremos que hacer es crearnos una rama nueva a partir de la de master.
+Para asegurarnos de ello ejecutamos los comandos:
+
+**************************** REFERENCIAR COMO PREPARAR UNA RAMA A PARTIR DE MASTER
+
+Cuando ya tenemos nuestra rama creada podemos empezar a trabajar en la solución.
 
 ## 13. Conclusiones y trabajo futuro
 Como conclusiones por parte de los integrantes del grupo de trabajo durante el desarrollo podemos decir que:
