@@ -269,6 +269,11 @@ Robo3T debería de quedar como se muestra en la imágen.
 
 **4.** Instalamos conector djongo.
 
+    pip install djongo
+
+**5.** Clase Router
+Para implementar mongoDB simultáneamente con postgreSQL, tendremos que configurar un router para que atienda todas las llamadas que se hagan al modulo store, mientras los demás módulos seguirán trabajando con postgreSQL.
+
 ## 13. Conclusiones y trabajo futuro
 Como conclusiones por parte de los integrantes del grupo de trabajo durante el desarrollo podemos decir que:
 * Nunca hemos tenido que gestionar código de manera organizada y siguiendo unas pautas, es por ello que al principio nos costó dejar los hábitos de malas prácticas adoptados durante todos estos años en la carrera.
