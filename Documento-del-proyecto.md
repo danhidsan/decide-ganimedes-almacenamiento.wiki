@@ -437,33 +437,40 @@ Desde el panel de administración de django creamos:
 ![imagen](https://i.imgur.com/yPb5W2j.png)  
 _Figura 10. Formulario creación usuario_    
 
-* Una pregunta y para una pregunta será necesario una votación.
+* Creamos una pregunta (_Figura 11_) y para una pregunta será necesario una votación(_Figura 12_).
 
-![imagen](https://i.imgur.com/MsxvFyz.png)
+![imagen](https://i.imgur.com/MsxvFyz.png)  
+_Figura 11. Formulario creación de una pregunta_    
 
-![imagen](https://i.imgur.com/Apy47PZ.png)
+![imagen](https://i.imgur.com/Apy47PZ.png)  
+_Figura 12. Formulario creación de una votación_    
 
-Una vez creada la votación la damos a **start voting** para así empezar la votación.
-![imagen](https://i.imgur.com/HlvYxRV.png)
+Una vez creada la votación la damos a **start voting** como se ve en la _Figura 13_ para así empezar la votación.
+![imagen](https://i.imgur.com/HlvYxRV.png)  
+_Figura 13. Pantalla para listar votaciones y donde se gestionan_    
 
-* Añadimos usuario creado al censo
-![imagen](https://i.imgur.com/9pEGpTm.png)
+* Añadimos usuario creado al censo desde el formulario de creación de censo como se ve en la _Figura 14_
+![imagen](https://i.imgur.com/9pEGpTm.png)  
+_Figura 14. Formulario de creación de censo_    
 
 Cuando ya hemos creado todos los registros votamos accediendo a la url:
 
     http://localhost:8000/booth/1/
 
-Realizamos voto
-![imagen](https://i.imgur.com/1FW5LFy.png)
+Realizamos voto desde la pantalla de votación como se ve en la _Figura 15_
+![imagen](https://i.imgur.com/1FW5LFy.png)  
+_Figura 15. Pantalla de votación_    
 
 Ahora solo nos queda ir a robo3T para comprobar que el voto se ha guardado correctamente en la base de datos MongoDB, mientras que por ejemplo los usuarios no, ya que estos se siguen almacenando en postgreSQL.
-Pinchamos dos veces sobre la colección **store_vote** que es donde se almacenan los votos.
+Pinchamos dos veces sobre la colección **store_vote** que es donde se almacenan los votos como se puede ver en la _Figura 16_ .
 
-![imagen](https://i.imgur.com/V3pNGKY.png)
+![imagen](https://i.imgur.com/V3pNGKY.png)  
+_Figura 16. Colección de votos almacenados_    
 
-Comprobamos por ejemplo que la colección **auth_user** continua vacía ya que los usuarios como se ha mencionado anteriormente se almacenan en postgreSQL.
+Comprobamos por ejemplo que la colección **auth_user** continua vacía como se puede ver en la _Figura 17_ ya que los usuarios como se ha mencionado anteriormente se almacenan en postgreSQL.
 
-![imagen](https://i.imgur.com/fqNtcxS.png)
+![imagen](https://i.imgur.com/fqNtcxS.png)  
+_Figura 17. Colección de usuarios almacenados_
 
 **10.** Mergear rama con master, tal y como se explica en el apartado de la union de nuestros cambios con master del [documento de gestión de ramas](https://github.com/danhidsan/decide-ganimedes-almacenamiento/wiki/Gesti%C3%B3n-de-ramas).
 
