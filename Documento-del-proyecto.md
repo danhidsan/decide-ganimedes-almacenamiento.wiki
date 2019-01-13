@@ -219,7 +219,39 @@ Para asegurarnos de ello ejecutamos los comandos:
 
 **************************** REFERENCIAR COMO PREPARAR UNA RAMA A PARTIR DE MASTER
 
-Cuando ya tenemos nuestra rama creada podemos empezar a trabajar en la solución.
+Cuando ya tenemos nuestra rama creada podemos empezar a trabajar en la solución.  
+**1.** Descargamos mongodb desde la página oficial.
+    [https://www.mongodb.com/download-center/community](url)  
+
+**2.** Extraemos mongoDB y lo instalamos.  
+
+    tar -zxvf robo3t-1.2.1-linux-x86_64-3e50a65.tar.gz  
+    dpkg -i mongodb-org-server_4.0.5_amd64.deb
+
+Una vez instalado podemos comprobar que este correctamente funcionando con el comando:  
+
+    systemctl status mongodb
+
+-Debería de salirnos por pantalla:  
+```
+● mongodb.service - An object/document-oriented database
+   Loaded: loaded (/lib/systemd/system/mongodb.service; enabled; vendor preset: enabled)
+   Active: active (running) since Fri 2018-12-28 15:31:35 WET; 1h 21min ago
+     Docs: man:mongod(1)
+ Main PID: 1234 (mongod)
+    Tasks: 35 (limit: 4915)
+   CGroup: /system.slice/mongodb.service
+           └─1234 /usr/bin/mongod --unixSocketPrefix=/run/mongodb --config /etc/mongodb.conf
+dic 28 15:31:35 joaquin-SATELLITE-L850-1RZ systemd[1]: Started An object/document-oriented database.
+
+```
+-Para comprobar el puerto donde está ejecutándose mongo: 
+ 
+   mongo --eval 'db.runCommand({ connectionStatus: 1 })'
+
+**3.** Instalamos interfaz gráfica
+*
+https://robomongo.org/download
 
 ## 13. Conclusiones y trabajo futuro
 Como conclusiones por parte de los integrantes del grupo de trabajo durante el desarrollo podemos decir que:
