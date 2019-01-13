@@ -149,3 +149,7 @@ Para explicar el mapa de herramientas, empezaremos por referirnos a los artefact
 ## 12. Ejercicio de propuesta de cambio
 
 ## 13. Conclusiones y trabajo futuro
+Como conclusiones por 
+Como trabajo futuro se propone la realización de las siguientes funcionalidades:
+* Integración por completo en el sistema de una base de datos NoSQL como es mongoDB.
+
