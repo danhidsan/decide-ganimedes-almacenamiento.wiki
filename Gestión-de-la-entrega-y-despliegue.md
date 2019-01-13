@@ -27,3 +27,20 @@ Figura 2
 ## Gestión del Despliegue
 
 Como se explica en el apartado de despliegue del documento de [Integración Continua](https://github.com/danhidsan/decide-ganimedes-almacenamiento/wiki/Integraci%C3%B3n-continua) de esta wiki, hacemos un despliegue automático por cada cambio que se haga en la rama "master".
+
+Para la realización del despliegue se ha utilizada la configuración subida por los compañeros de *decide-ganimedes-autenticacion* a *decide-ganimedes*, y en nuestro grupo de trabajo hemos tenido que hacer las siguientes modificaciones para adpatarlo a nuestra solución:
+
+1. Añadir el comando de "migrate" para nuestra base de datos Mongo al archivo "Procfile" tal y como se muestra en la Figura 3.
+
+  Figura 3
+  ![Procfile heroku](./images/procfile.png)
+
+2.Añadir un nuevo "addon" de MongoDB a la configuración de Heroku, tal y como se muestra en la Figura 4
+
+  Figura 4
+  ![Addon Heroku](./images/heroku2.png)
+
+3.Configurar el archivo "local_settings_heroku" con la configuración de nuestra base de datos de MongoDB tal y como se muestra en la Figura 5.
+
+  Figura 5
+  ![local settings heroku](./images/local_settings.png)
