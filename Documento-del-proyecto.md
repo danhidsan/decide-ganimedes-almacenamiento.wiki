@@ -226,6 +226,8 @@ Para consultar toda la información relacionada con la gestión de la construcci
 
 ## 10. Gestión de liberaciones, despliegue y entregas
 
+Para consultar toda la información realacionada con la gestión del despliegue y entregas, acceder a documento de [Gestion de la entrega y el despliegue]()
+
 ## 11. Mapa de herramientas
 
 ![imagen](./images/tools.jpg)
