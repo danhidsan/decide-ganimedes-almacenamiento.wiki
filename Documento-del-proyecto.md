@@ -24,7 +24,7 @@
 - García Gallego, Julia:
 - Hidalgo Sanchez-Noriega, Daniel: 5
 - Jiménez Vega, María:
-- Rodriguez Pérez, Jose Joaquin:
+- Rodriguez Pérez, Jose Joaquin: 4
 
 ## Enlaces de interés
 * Presentación exlicativa sistema decide: [presentación](https://1984.lsi.us.es/wiki-egc/images/egc/6/6e/00-Decide1718.pdf)
@@ -43,7 +43,7 @@ Se han llevado a cabo mejoras como:
 Los sistemas de almacenamiento  cada vez cobran más importancia debido a la gran cantidad de datos que se generan. Los dos tipos principales de base de datos en la actualidad son SQL y NoSQL, este último con una tendencia al alza debido a su gran escalabilidad y rendimiento que ofrecen frente a las base de datos SQL.
 Es por ello que se ha decido implementar en el sistema decide, una base de datos NoSQL como es mongoDB, así conseguiremos aumentar el rendimiento del sistema y, además, será un sistema mucho más flexible a la hora de almacenar votos.
 Como cambiar la estructura de un sistema completo ya implementado para todos sus módulos en lo que a sistema de almacenamiento se refiere era una tarea muy compleja, se decidió implementar mongoDB para un sólo módulo, así, el sistema trabajaría con mongoDB(NoSQL) y postgreSQL(SQL) simultáneamente.
-Las copias de seguridad de base de datos también son un punto muy....
+Las copias de seguridad de base de datos también son un punto muy importante en la actualidad, ya que los datos tienen un gran valor y no se debe de minimizar el riesgo a la pérdida por completo de ellos. Es por ello que se ha implementado la posibilidad de realizar backups de la base de datos para, en caso de pérdida de datos u otros errores que nos hicieran perder la información, pudiésemos recuperarla.
 
 ## 3. Descripción del sistema
 Decide Ganimedes Almacenamiento es una aplicación web desarrollada en lenguaje Python bajo el framework de Django enfocado a realizar votaciones. La aplicación se constituye por varios módulos independientes interconectados entre sí.
@@ -89,6 +89,7 @@ Los diferentes sistemas operativos que hemos utilizado en el proyecto se detalla
 | [Jiménez Vega María](https://github.com/marjimveg1)         | Ubuntu 18.04.1 LTS              |
 | [RGarcía Gallego Júlia](https://github.com/julgargal)         | Ubuntu 18.04.1 LTS              |
 
+<<<<<<< HEAD
 ### Entorno de ejecución en local
 La ejecución del código de Decide mientras este se encontraba en desarrollo se ha podido hacer de dos formas a elegir por el desarrollador, ejecutando un entorno de desarrollo con Docker o simplemente usando el entorno de ejecución que te proporciona Django. A continuación detallamos los dos entornos comentados:
 
@@ -109,6 +110,9 @@ Este repositorio se compone de dos ficheros:
 
 
 ###  Instalación PyCharm 2018.3 (Professional Edition)
+=======
+###  5.1 Instalación PyCharm 2018.3 (Professional Edition)
+>>>>>>> c7dc64b9ad1b78cc31b413efcae3ec863dc82ee7
 Para la instalación de PyCharm seleccionamos download en el link de descarga [Link Descarga](https://www.jetbrains.com/pycharm/download/#section=linux) de la versión profesional como se ve en la imágen:
 ![image](https://i.imgur.com/Z9BIJTV.jpg)
 
@@ -122,7 +126,7 @@ Sólo queda seguir los pasos del instalador hasta que finalice su instalación.
 Para ejecutar PyCharm ejecutamos el comando:  
 `sudo su charm`
 
-###  Instalación licencia PyCharm 2018.3 (Professional Edition)
+###  5.2 Instalación licencia PyCharm 2018.3 (Professional Edition)
 Lo primero será obtener una licencia con la cuenta de la universidad de Sevilla para poder usar PyCharm en su versión Professional rellenando este formulario:
 
 ![image](https://i.imgur.com/35Uqum7.jpg)
@@ -168,3 +172,14 @@ Para explicar el mapa de herramientas, empezaremos por referirnos a los artefact
 ## 12. Ejercicio de propuesta de cambio
 
 ## 13. Conclusiones y trabajo futuro
+Como conclusiones por parte de los integrantes del grupo de trabajo durante el desarrollo podemos decir que:
+* Nunca hemos tenido que gestionar código de manera organizada y siguiendo unas pautas, es por ello que al principio nos costó dejar los hábitos de malas prácticas adoptados durante todos estos años en la carrera.
+* El nivel de git de la mayoría de los integrantes era nulo, siempre se había trabajado con herramientas visuales la gestión de código, por tanto,se ha encontrado la dificultad en, una vez realizada la mejora de un método,subirla a gitHub mediante la herramienta git.
+* Nunca habíamos trabajado en un proyecto ya desarrollado y que no fuera por nosotros,y tampoco en la tecnología django, entonces se han necesitado muchas horas de trabajo a la lectura de documentación acerca de django y sobre todo en entender como funcionaba el sistema decide.
+* Todos los integrantes ya hemos realizado trabajos en grupos prácticamente desde primer curso del grado, entonces no nos ha resultado complicado gestionarnos y comunicarnos entre nosotros.
+
+Como trabajo futuro se propone la realización de las siguientes funcionalidades:
+* Integración por completo en el sistema de una base de datos NoSQL como es mongoDB.
+* Enviar notificación al usuario cuando se almacene su voto (No realizada por falta de tiempo). [link issue](https://github.com/danhidsan/decide-ganimedes-almacenamiento/issues/13)
+* 
+
