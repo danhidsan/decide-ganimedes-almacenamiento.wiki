@@ -226,7 +226,7 @@ Para consultar toda la información relacionada con la gestión de la construcci
 
 ## 10. Gestión de liberaciones, despliegue y entregas
 
-Para consultar toda la información realacionada con la gestión del despliegue y entregas, acceder a documento de [Gestion de la entrega y el despliegue]()
+Para consultar toda la información realacionada con la gestión del despliegue y entregas, acceder a documento de [Gestion de la entrega y el despliegue](https://github.com/danhidsan/decide-ganimedes-almacenamiento/wiki/Gesti%C3%B3n-de-la-entrega-y-despliegue)
 
 ## 11. Mapa de herramientas
 
