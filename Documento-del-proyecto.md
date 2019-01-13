@@ -300,6 +300,131 @@ Robo3T debería de quedar como se muestra en la imágen.
 
 **5.** Clase Router
 Para implementar mongoDB simultáneamente con postgreSQL, tendremos que configurar un router para que atienda todas las llamadas que se hagan al modulo store, mientras los demás módulos seguirán trabajando con postgreSQL.
+Crear clase **dbRouter.py** dentro del módulo sotore.
+
+```
+class StoreDBRouter(object):
+    def db_for_read(self, model, **hints):
+        """
+        Attempts to read auth models go to auth_db.
+        """
+        if model._meta.app_label == 'store':
+            return 'mongo'
+        return None
+
+    def db_for_write(self, model, **hints):
+        """
+        Attempts to write auth models go to auth_db.
+        """
+        if model._meta.app_label == 'store':
+            return 'mongo'
+        return None
+
+    def allow_relation(self, obj1, obj2, **hints):
+        """
+        Allow relations if a model in the auth app is involved.
+        """
+        if obj1._meta.app_label == 'store' or \
+                obj2._meta.app_label == 'store':
+            return True
+        return None
+
+    def allow_migrate(self, db, app_label, model_name=None, **hints):
+        """
+        Make sure the auth app only appears in the 'auth_db'
+        database.
+        """
+        if app_label == 'store':
+            return db == 'mongo'
+        return None
+```
+
+**6.** Configuración ficheros settings
+En settings.py añadimos la base de datos MongoDB además de la de postreSQL:
+
+```
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
+    },
+    'mongo': {
+        'ENGINE': 'djongo',
+        'NAME': 'mongo',
+    }
+```
+
+Además debemos de añadir:
+
+    DATABASE_ROUTERS = ['store.dbRouter.StoreDBRouter']
+
+En local_settings.py también ponemos lo que hemos puesto en el settings.py
+
+```
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
+    },
+    'mongo': {
+        'ENGINE': 'djongo',
+        'NAME': 'mongo',
+    }
+```
+
+**7.** Realizamos la migración de la base datos:
+
+    python3 manage.py makemigrations
+    python3 manage.py migrate
+
+Para migrar la base de datos en una base de datos específica además de los comandos anteriores hay que usar un comando específico:
+
+    python manage.py migrate --database=mongo
+
+Una vez que hemos migrado ambas bases de datos, desde robo3T debería de quedarnos así:
+
+![imagen](https://i.imgur.com/E7Efs8L.png)
+
+**8.** Creamos un usuario para poder logearnos en el panel admin de Django.
+
+    python3 manage.py createsuperuser
+
+**9.** Testeamos que el sistema funcione correctamente
+Nos logeamos en el panel de administrador de django.
+
+    python manage.py runserver
+
+Desde el panel de administración de django creamos:
+* Un usuario.
+![imagen](https://i.imgur.com/yPb5W2j.png)
+
+* Una pregunta y para una pregunta será necesario una votación.
+
+![imagen](https://i.imgur.com/MsxvFyz.png)
+
+![imagen](https://i.imgur.com/Apy47PZ.png)
+
+Una vez creada la votación la damos a **start voting** para así empezar la votación.
+![imagen](https://i.imgur.com/HlvYxRV.png)
+
+* Añadimos usuario creado al censo
+![imagen](https://i.imgur.com/9pEGpTm.png)
+
+Cuando ya hemos creado todos los registros votamos accediendo a la url:
+
+    http://localhost:8000/booth/1/
+
+Realizamos voto
+![imagen](https://i.imgur.com/1FW5LFy.png)
+
+Ahora solo nos queda ir a robo3T para comprobar que el voto se ha guardado correctamente en la base de datos MongoDB, mientras que por ejemplo los usuarios no, ya que estos se siguen almacenando en postgreSQL.
+Pinchamos dos veces sobre la colección **store_vote** que es donde se almacenan los votos.
+
+![imagen](https://i.imgur.com/V3pNGKY.png)
+
+Comprobamos por ejemplo que la colección **auth_user** continua vacía ya que los usuarios como se ha mencionado anteriormente se almacenan en postgreSQL.
+
+![imagen](https://i.imgur.com/fqNtcxS.png)
 
 ## 13. Conclusiones y trabajo futuro
 
