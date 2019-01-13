@@ -61,6 +61,8 @@ En el caso de los pull request nuestro equipo de trabajo ha añadido un archivo 
 
 Cada vez que hagamos un pull request, deberemos añadir tambien, a uno o varios revisores, añadir una o mas etiquetas, un proyecto en el caso de que lo hubiera y un milestone en el caso de que lo hubiera.
 
+Una vez que el pull request ha sido revisado y a pasado todos los test pertinentes, el coordinador del grupo de trabajo debe unir los cambios con la rama "master" con el botón "Merge" que proporciona GitHub.
+
 
 ### Referencias
 
