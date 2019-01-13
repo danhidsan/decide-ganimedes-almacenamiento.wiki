@@ -24,7 +24,7 @@
 - García Gallego, Julia:
 - Hidalgo Sanchez-Noriega, Daniel: 5
 - Jiménez Vega, María:
-- Rodriguez Pérez, Jose Joaquin:
+- Rodriguez Pérez, Jose Joaquin: 4
 
 ## Enlaces de interés
 * Presentación exlicativa sistema decide: [presentación](https://1984.lsi.us.es/wiki-egc/images/egc/6/6e/00-Decide1718.pdf)
