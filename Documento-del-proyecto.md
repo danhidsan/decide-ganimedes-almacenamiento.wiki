@@ -89,7 +89,7 @@ En cuanto a los sistemas operativos:
 | [Jiménez Vega María](https://github.com/marjimveg1)         | Ubuntu 18.04.1 LTS              |
 | [RGarcía Gallego Júlia](https://github.com/julgargal)         | Ubuntu 18.04.1 LTS              |
 
-###  Instalación PyCharm 2018.3 (Professional Edition)
+###  5.1 Instalación PyCharm 2018.3 (Professional Edition)
 Para la instalación de PyCharm seleccionamos download en el link de descarga [Link Descarga](https://www.jetbrains.com/pycharm/download/#section=linux) de la versión profesional como se ve en la imágen:
 ![image](https://i.imgur.com/Z9BIJTV.jpg)
 
@@ -103,7 +103,7 @@ Sólo queda seguir los pasos del instalador hasta que finalice su instalación.
 Para ejecutar PyCharm ejecutamos el comando:  
 `sudo su charm`
 
-###  Instalación licencia PyCharm 2018.3 (Professional Edition)
+###  5.2 Instalación licencia PyCharm 2018.3 (Professional Edition)
 Lo primero será obtener una licencia con la cuenta de la universidad de Sevilla para poder usar PyCharm en su versión Professional rellenando este formulario:
 
 ![image](https://i.imgur.com/35Uqum7.jpg)
