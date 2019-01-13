@@ -11,12 +11,9 @@ En primera instancia el equipo de trabajo decidió utilizar Travis CI para gener
 
 Por tanto, tras un tiempo de investigación descubrimos que el propio repositorio de Docker Hub tiene una herramienta de automatización mediante la que podemos programar construcciones de imagenes según se hangan cambios en nuestro repositorio.
 
-Figura 1
-![Captura 1 Docker Hub](./images/dockerhub1.png)
-Figura 2
-![Captura 2 Docker Hub](./images/dockerhub2.png)
-Figura 3
-![Captura 3 Docker Hub](./images/dockerhub3.png)
+![Captura 1 Docker Hub](./images/dockerhub1.png)                                                                         *Figura 1: Linea temporal de construcciones*
+![Captura 2 Docker Hub](./images/dockerhub2.png)                                                                         *Figura 2: Configuración de construcciones*
+![Captura 3 Docker Hub](./images/dockerhub3.png)                                                                         *Figura 3: Historial de construcciones*
 
 Tal y como se muestra las tres Figuras anteriores, hemos creado una construcción automática del código que se encuentra alojado en nuestro repositorio de GitHub. GitHub se comunica con Docker Hub a través de un "web hook", por lo que hemos configurado en que cada vez que se haga un cambio en la rama "master" se haga una construcción de la imagen de Docker de Decide.
 
@@ -26,8 +23,7 @@ Una parte importante del desarrollo software es el desarrollo de test unitarios 
 
 Este proceso de ejecución de los test se ha automatizado usando la herramienta de integración continua Travis CI, de forma que cada vez que hacemos un cambio en la rama "master" de nuestro repositorio, GitHub notifica a Travis a través de un "web hook" y Travis ejecuta los test que hemos definido previamente en el código.
 
-Figura 4
-![Ejemplo test de Travis](./images/travis1.png)
+![Ejemplo test de Travis](./images/travis1.png)                                                                          *Figura 4: Ejemplo de tests ejecutados en Travis*
 
 En la Figura 4 se detalla un conjunto de test ejecutados por Travis que son finalizados con éxito. Una vez finalizados los test, Travis notificarará a GitHub tanto si los test han sido buenos como si han sido malos.
 
@@ -37,7 +33,7 @@ En los dos apartados anteriores hemos comentado dos herramientas que se pueden c
 
 Heroku nos permite conectarnos con GitHub. En nuestro caso hemos configurado que cada vez que se haga un cambio en la rama "master" de nuestro repositorio y estos cambios hayan pasado todos los tests ejecutados por Travis, se realice un construcción del proyecto y un despliegue en Heroku.
 
-Figura 5
 ![Conexión Heroku-GitHub](./images/heroku.png)
+*Figura 5: Muestra de la conexión entre Heroku y GitHub*
 
 En la Figura 5 se detalla como Heroku se ha conectado a nuestro repositorio del proyecto.

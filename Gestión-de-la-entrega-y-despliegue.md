@@ -12,8 +12,7 @@ A parte de los cambios del travis.yml también se han aplicacdo los cambios nece
 - RAMA_TRAVIS: Rama del repositorio desde la que se creará la entrega al hacer push.
 - TOKEN_TRAVIS: Token personal del coordinador.
 
-Figura 1
-![Variables Travis](./images/travis2.png)
+![Variables Travis](./images/travis2.png)                                                                                *Figura 1: Variables configuradas en Travis*
 
 En la Figura 2 se muestra como se añaden las variables anteriormente comentadas a la configuración de nuestro Travis.
 
@@ -21,8 +20,7 @@ Por tanto, cada vez que hagamos algún cambio en la rama "master", Travis genera
 
 Para acceder a los entregables generados se deberá acceder a la pestaña "release" de GitHub.
 
-Figura 2
-![Ejemplo ubicación release](./images/github.png)
+![Ejemplo ubicación release](./images/github.png)                                                                        *Figura 2: Ubicación de releases*
 
 ## Gestión del Despliegue
 
@@ -32,15 +30,12 @@ Para la realización del despliegue se ha utilizada la configuración subida por
 
 1. Añadir el comando de "migrate" para nuestra base de datos Mongo al archivo "Procfile" tal y como se muestra en la Figura 3.
 
-  Figura 3
-  ![Procfile heroku](./images/procfile.png)
+  ![Procfile heroku](./images/procfile.png)                                                                              *Figura 3: Ejemplo de procfile*
 
 2.Añadir un nuevo "addon" de MongoDB a la configuración de Heroku, tal y como se muestra en la Figura 4
 
-  Figura 4
-  ![Addon Heroku](./images/heroku2.png)
+  ![Addon Heroku](./images/heroku2.png)                                                                                  *Figura 4: Muestra del nuevo addon de heroku*
 
 3.Configurar el archivo "local_settings_heroku" con la configuración de nuestra base de datos de MongoDB tal y como se muestra en la Figura 5.
 
-  Figura 5
-  ![local settings heroku](./images/local_settings.png)
+  ![local settings heroku](./images/local_settings.png)                                                                  *Figura 5: Muestra del local settings para Heroku*

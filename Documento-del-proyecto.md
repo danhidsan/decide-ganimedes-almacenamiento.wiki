@@ -217,7 +217,8 @@ Aunque la gestión de las bases de datos también debe ir ajustada a las prefere
 Para consultar toda la información relacionada con la gestión de las incidencias, acceder al Documento de [Gestion de Incidencias](https://github.com/danhidsan/decide-ganimedes-almacenamiento/wiki/Gesti%C3%B3n-de-incidencias) que se encuentra en el menú de la parte superior derecha de esta wiki.
 
 ## 7. Gestión de depuración
-En cuanto a la gestión de depuración no se ha establecido explícitamente dicha gestión, sino que cada integrante, cuando trabajaba en su mejora, debía de tener una issue creada como ya se ha explicado en el apartado ****CREACIÓN ISSUE . Una vez creada, el integrante ya podía trabajar en la mejora que hacía referencia dicha issue.
+
+En cuanto a la gestión de depuración no se ha establecido explícitamente dicha gestión, sino que cada integrante, cuando trabajaba en su mejora, debía de tener una issue creada como ya se ha explicado en el apartado [gestion de las incidencias](https://github.com/danhidsan/decide-ganimedes-almacenamiento/wiki/Gesti%C3%B3n-de-incidencias). Una vez creada, el integrante ya podía trabajar en la mejora que hacía referencia dicha issue.
 Si el integrante se encontraba con algún error en su implementación o necesitaba ayuda, lo escribía en dicha issue para informar al resto del equipo y que supiesen el estado de la tarea o los problemas con los que se encontraba.
 Una vez el equipo era consciente de problema que tenía el integrante, ya podían darle feedback al respecto y así ayudar a la implementación de la mejora.
 
