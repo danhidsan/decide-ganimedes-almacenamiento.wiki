@@ -1,12 +1,13 @@
 # Decide Ganímedes, Subsistema de Almacenamiento
 
 ## Índice
+
 **1.** Resumen  
 **2.** Introducción y contexto  
 **3.** Descripción del sistema  
 **4.** Planificación del proyecto  
-**5.** Entorno de desarrollo    
-**6.** Gestión de incidencias    
+**5.** Entorno de desarrollo
+**6.** Gestión de incidencias
 **7.** Gestión de depuración  
 **8.** Gestión del código fuente  
 **9.** Gestión de la construcción e integración continua  
@@ -19,7 +20,7 @@
 
 ## ID de Opera: 122
 
-## Miembros del grupo:
+## Miembros del grupo
 
 - García Gallego, Julia:
 - Hidalgo Sanchez-Noriega, Daniel: 5
@@ -27,37 +28,42 @@
 - Rodriguez Pérez, Jose Joaquin: 4
 
 ## Enlaces de interés
-* Presentación exlicativa sistema decide: [presentación](https://1984.lsi.us.es/wiki-egc/images/egc/6/6e/00-Decide1718.pdf)
 
-* Repositorio del grupo: [repositorio](https://github.com/danhidsan/decide-ganimedes-almacenamiento)
+-Presentación exlicativa sistema decide: [presentación](https://1984.lsi.us.es/wiki-egc/images/egc/6/6e/00-Decide1718.pdf)
+
+-Repositorio del grupo: [repositorio](https://github.com/danhidsan/decide-ganimedes-almacenamiento)
 
 ## 1. Resumen
+
 En el trabajo llevado a cabo por Decide Ganimedes Almacenamiento se ha gestionado todo lo relacionado con la base de datos que ya estaba implementada en el sistema, así como la nueva base de datos que ha sido implementada.
 Se han llevado a cabo mejoras como:
-* La implementación de llamadas API por la que se realizan consultas mediante el método GET al modulo store y se devuelve los datos solicitados.
-* Se ha implementado la funcionalidad de poder realizar backups de la base de datos.
-* Implementación de una nueva base de datos NoSQL como es MongoDB trabajando simultáneamente con PostgreSQL.
-* Se ha desplegado el sistema en Amazon AWS.
+-La implementación de llamadas API por la que se realizan consultas mediante el método GET al modulo store y se devuelve los datos solicitados.
+-Se ha implementado la funcionalidad de poder realizar backups de la base de datos.
+-Implementación de una nueva base de datos NoSQL como es MongoDB trabajando simultáneamente con PostgreSQL.
+-Se ha desplegado el sistema en Amazon AWS.
 
 ## 2. Introducción y contexto
+
 Los sistemas de almacenamiento  cada vez cobran más importancia debido a la gran cantidad de datos que se generan. Los dos tipos principales de base de datos en la actualidad son SQL y NoSQL, este último con una tendencia al alza debido a su gran escalabilidad y rendimiento que ofrecen frente a las base de datos SQL.
 Es por ello que se ha decido implementar en el sistema decide, una base de datos NoSQL como es mongoDB, así conseguiremos aumentar el rendimiento del sistema y, además, será un sistema mucho más flexible a la hora de almacenar votos.
 Como cambiar la estructura de un sistema completo ya implementado para todos sus módulos en lo que a sistema de almacenamiento se refiere era una tarea muy compleja, se decidió implementar mongoDB para un sólo módulo, así, el sistema trabajaría con mongoDB(NoSQL) y postgreSQL(SQL) simultáneamente.
 Las copias de seguridad de base de datos también son un punto muy importante en la actualidad, ya que los datos tienen un gran valor y no se debe de minimizar el riesgo a la pérdida por completo de ellos. Es por ello que se ha implementado la posibilidad de realizar backups de la base de datos para, en caso de pérdida de datos u otros errores que nos hicieran perder la información, pudiésemos recuperarla.
 
 ## 3. Descripción del sistema
+
 Decide Ganimedes Almacenamiento es una aplicación web desarrollada en lenguaje Python bajo el framework de Django enfocado a realizar votaciones. La aplicación se constituye por varios módulos independientes interconectados entre sí.
 ![image](https://i.imgur.com/jlC7VmX.jpg)
-* Base: Implementa funcionalidades comunes.
-* Authentication: Mediante el que los usuarios pueden autenticarse.
-* Census: Relacionado con el módulo de authentication y guarda quién puede votar y quién ha votado.
-* Voting: Implementa la definición de las votaciones.
-* Booth: Cabina de votación donde entrará el votante para emitir su voto.
-* Mixnet: Encargada de la parte de criptografía.
-* Postprocesado: Con los números obtenidos en el recuento se genera un resultado coherente.
-* Visualización: Visualizador de los datos emitidos por postprocesado.
+-Base: Implementa funcionalidades comunes.
+-Authentication: Mediante el que los usuarios pueden autenticarse.
+-Census: Relacionado con el módulo de authentication y guarda quién puede votar y quién ha votado.
+-Voting: Implementa la definición de las votaciones.
+-Booth: Cabina de votación donde entrará el votante para emitir su voto.
+-Mixnet: Encargada de la parte de criptografía.
+-Postprocesado: Con los números obtenidos en el recuento se genera un resultado coherente.
+-Visualización: Visualizador de los datos emitidos por postprocesado.
 
 ## 4. Planificación del proyecto
+
 Con respecto a la planificación se han tenido en cuenta las distintas ponderaciones que cada integrante del grupo había elegido para el proyecto:  
 
 | Integrante        | Nivel Implicación |
@@ -68,18 +74,18 @@ Con respecto a la planificación se han tenido en cuenta las distintas ponderaci
 | [RGarcía Gallego Júlia](https://github.com/julgargal)                  | 55% |
 
 Una vez sabíamos qué implicación tenía cada integrante, el reparto de tareas se ha ido usando es el propio [tablero Kanban](https://github.com/danhidsan/decide-ganimedes-almacenamiento/projects/1) que nos proporciona github y en donde se pueden observar varias columnas:
-* To Do: Columna donde se encuentra todas las tareas por realizar.
-* In Progress: Especifica aquellas tareas que se encuentran en proceso.
-* Pending Revision: Una vez una tarea se finaliza pasa a esta columna donde debe de ser revisada por al menos un miembro del equipo.
-* Done: Si una tarea pasa la revisión pasa a finalizada.
-* Archived: Contiene tareas que no se han podido implementar o se decidió que no se implementasen.
-
-
+-To Do: Columna donde se encuentra todas las tareas por realizar.
+-In Progress: Especifica aquellas tareas que se encuentran en proceso.
+-Pending Revision: Una vez una tarea se finaliza pasa a esta columna donde debe de ser revisada por al menos un miembro del equipo.
+-Done: Si una tarea pasa la revisión pasa a finalizada.
+-Archived: Contiene tareas que no se han podido implementar o se decidió que no se implementasen.
 
 ## 5. Entorno de desarrollo
+
 Como el entorno de trabajo de los integrantes del equipo de trabajo es algo mas gusto de cada desarrollador, hemos propuesto diferentes alternativas en las herramientas que hemos utilizado.
 
 ### Sistema operativo
+
 Los diferentes sistemas operativos que hemos utilizado en el proyecto se detallan en la tabla de abajo:
 
 | Integrante        | Sistema Operativo |
@@ -89,11 +95,12 @@ Los diferentes sistemas operativos que hemos utilizado en el proyecto se detalla
 | [Jiménez Vega María](https://github.com/marjimveg1)         | Ubuntu 18.04.1 LTS              |
 | [RGarcía Gallego Júlia](https://github.com/julgargal)         | Ubuntu 18.04.1 LTS              |
 
-<<<<<<< HEAD
 ### Entorno de ejecución en local
+
 La ejecución del código de Decide mientras este se encontraba en desarrollo se ha podido hacer de dos formas a elegir por el desarrollador, ejecutando un entorno de desarrollo con Docker o simplemente usando el entorno de ejecución que te proporciona Django. A continuación detallamos los dos entornos comentados:
 
 #### Entorno de ejecución con Docker
+
 Durante el comienzo del proyecto algunos integrantes del grupo tuvieron bastantes problemas para instalar y ejecutar las herramientas necesarias para ejecutar el sistema Dicide. Para solucionar esta problemática se decidió crear un entorno de desarrollo en Docker con docker-compose. De esta formar, con solo ejecutar un comando, los integrantes del equipo de desarrollo podían tener los diferentes componentes necesarios para ejecutar Decide instalados y ejecutados en el momento, sin tener que preocuparse de instalarlos y configurarlos uno a uno.
 
 Como este entorno de desarrollo iba a ser utilizada a elección del desarrollador, no se ha incluido en el repositorio de código de Decide, con el fin de evitar conflictos a la hora de integrarnos con los demas grupos. Por tanto, se decidió subir el entorno a un repositorio a parte llamado [decide-docker-dev-enviroment](https://github.com/danhidsan/decide-docker-dev-enviroment).
@@ -108,11 +115,8 @@ Este repositorio se compone de dos ficheros:
 
 #### Entorno de ejecución con Django
 
+### Instalación PyCharm 2018.3 (Professional Edition)
 
-###  Instalación PyCharm 2018.3 (Professional Edition)
-=======
-###  5.1 Instalación PyCharm 2018.3 (Professional Edition)
->>>>>>> c7dc64b9ad1b78cc31b413efcae3ec863dc82ee7
 Para la instalación de PyCharm seleccionamos download en el link de descarga [Link Descarga](https://www.jetbrains.com/pycharm/download/#section=linux) de la versión profesional como se ve en la imágen:
 ![image](https://i.imgur.com/Z9BIJTV.jpg)
 
@@ -126,7 +130,8 @@ Sólo queda seguir los pasos del instalador hasta que finalice su instalación.
 Para ejecutar PyCharm ejecutamos el comando:  
 `sudo su charm`
 
-###  5.2 Instalación licencia PyCharm 2018.3 (Professional Edition)
+### 5.2 Instalación licencia PyCharm 2018.3 (Professional Edition)
+
 Lo primero será obtener una licencia con la cuenta de la universidad de Sevilla para poder usar PyCharm en su versión Professional rellenando este formulario:
 
 ![image](https://i.imgur.com/35Uqum7.jpg)
