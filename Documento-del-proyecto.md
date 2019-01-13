@@ -363,6 +363,25 @@ DATABASES = {
     }
 ```
 
+**7.** Realizamos la migración de la base datos:
+
+    python3 manage.py makemigrations
+    python3 manage.py migrate
+
+Para migrar la base de datos en una base de datos específica además de los comandos anteriores hay que usar un comando específico:
+
+    python manage.py migrate --database=mongo
+
+Una vez que hemos migrado ambas bases de datos, desde robo3T debería de quedarnos así:
+
+![imagen](https://i.imgur.com/E7Efs8L.png)
+
+**8.**Creamos un usuario para poder logearnos en el panel admin de Django.
+
+    python3 manage.py createsuperuser
+
+**9.**Testeamos que el sistema funcione correctamente
+Nos logeamos en el panel de administrador de django.
 
 
 ## 13. Conclusiones y trabajo futuro
