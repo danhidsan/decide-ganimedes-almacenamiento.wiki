@@ -196,8 +196,20 @@ Para explicar el mapa de herramientas, empezaremos por referirnos a los artefact
 ## 12. Ejercicio de propuesta de cambio
 Para la ejecución del ejercicio propuesto será necesario tener configurado el entorno de desarrollo tal y como se explica en dicho apartado.
 
-###Ejercicio propuesto
+### Ejercicio propuesto
 Implementar en el sistema base de decide el almacenamiento de votos en una base de datos NoSQL como es mongoDB.
+
+#### Paso 1. Abrir una incidencia y ponerla en proceso.
+El primer paso para resolver el ejercicio será crear una incidencia donde quede reflejado lo que se va hacer y además se deberán de añadir etiquetas como:
+* **Assignes:** Deberemos de asignarnos a nosotros la issue además quien vaya a realizarnos el seguimiento.
+* **Labels:** Elegir la etiqueta mejora al ser una mejora.
+* **Projects:** Elegimos nuestro proyecto.
+* **Milestone:** Elegimos M3.
+
+![imagen](https://i.imgur.com/6oYTclD.png)
+
+Una vez creada la incidencia habrá que añadirla al tablero kanban de gitHub para más tarde establecerla como en proceso.
+Para añadirla al tablero tendremos que irnos a la pestaña Projects, en esta pestaña veremos una opción de cards, donde
 
 #### Paso 1. Abrir una incidencia
 
