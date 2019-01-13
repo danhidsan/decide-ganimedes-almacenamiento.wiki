@@ -200,15 +200,15 @@ Para la edición del código fuente no se han seleccionado ninguna herramienta e
 
 **1.** **PyCharm:** Es uno de los entornos de desarrollo más completos para Python. Es parte del suite de herramientas de programación ofrecidas por JetBrains, que cuenta con entornos para construir código en distintos idiomas como PHP, Ruby, C y Java. Para mas información sobre la herramienta y su Descargar entrar en la [pagina oficial](https://www.jetbrains.com/pycharm/) de JetBrains.
 
-**2.** **Visual Studio Code:** Visual Studio Code es un editor de código fuente desarrollado por Microsoft para Windows , Linux y macOS. Incluye soporte para la depuración, control integrado de Git , resaltado de sintaxis, finalización inteligente de código, fragmentos y refactorización de código. Además, es un IDE muy personalizable, pudiendo instalar diferentes temas y plugins desarrollados por la comunidad de desarrollo. Para mas información sobre la herramienta y su descarga acceder a la [pagina oficial]([pagina oficial](https://code.visualstudio.com/) de Visual Studio Code.
+**2.** **Visual Studio Code:** Visual Studio Code es un editor de código fuente desarrollado por Microsoft para Windows , Linux y macOS. Incluye soporte para la depuración, control integrado de Git , resaltado de sintaxis, finalización inteligente de código, fragmentos y refactorización de código. Además, es un IDE muy personalizable, pudiendo instalar diferentes temas y plugins desarrollados por la comunidad de desarrollo. Para mas información sobre la herramienta y su descarga acceder a la [pagina oficial](https://code.visualstudio.com/) de Visual Studio Code.
 
 ### Entorno para la gestión de las bases de datos
 
 Aunque la gestión de las bases de datos también debe ir ajustada a las preferencias del desarrollador, desde nuestro equipo de trabajo se han selecionado 2 herramientas como recomendación.
 
-**1.** **Robo3T:** Para la gestión de bases de datos MongoDB. Anteriormente llamado RoboMongo, Robo3T es una gestor visual de bases de datos no relacionales con MongoDB, en el cual vamos a poder manipular todas nuestras colecciones y documentos. Para mas información sobre la herramienta y su descarga acceder a la[pagina oficial](https://robomongo.org/) de Robo3T
+**1.** **Robo3T:** Para la gestión de bases de datos MongoDB. Anteriormente llamado RoboMongo, Robo3T es una gestor visual de bases de datos no relacionales con MongoDB, en el cual vamos a poder manipular todas nuestras colecciones y documentos. Para mas información sobre la herramienta y su descarga acceder a la [pagina oficial](https://robomongo.org/) de Robo3T
 
-**1.** **DataGrip:** Para la gestión de bases de datos relacionales. Es un IDE unicamente dedicado a la gestión de bases de datos relacionales, creado por la empresa JetBrains para los profesionales de las bases de datos SQL.  Para mas información sobre la herramienta y su descarga acceder a la [pagina oficial]([pagina oficial](https://www.jetbrains.com/datagrip/) de JetBrains.
+**1.** **DataGrip:** Para la gestión de bases de datos relacionales. Es un IDE unicamente dedicado a la gestión de bases de datos relacionales, creado por la empresa JetBrains para los profesionales de las bases de datos SQL.  Para mas información sobre la herramienta y su descarga acceder a la [pagina oficial](https://www.jetbrains.com/datagrip/) de JetBrains.
 
 ## 6. Gestión de incidencias
 
