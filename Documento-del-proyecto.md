@@ -211,13 +211,13 @@ Aunque la gestión de las bases de datos también debe ir ajustada a las prefere
 
 ## 6. Gestión de incidencias
 
-YA HECHO
+Para consultar toda la información relacionada con la gestión de las incidencias, acceder al Documento de [Gestion de Incidencias](https://github.com/danhidsan/decide-ganimedes-almacenamiento/wiki/Gesti%C3%B3n-de-incidencias) que se encuentra en el menú de la parte superior derecha de esta wiki.
 
 ## 7. Gestión de depuración
 
 ## 8. Gestión del código fuente
 
-YA HECHO
+Para consultar toda la información relacionada con la gestión del código fuente, acceder al Documento de [Gestión del código](https://github.com/danhidsan/decide-ganimedes-almacenamiento/wiki/Gesti%C3%B3n-del-c%C3%B3digo) que se encuentra en el menú de la parte superior derecha de esta wiki.
 
 ## 9. Gestión de la construcción e integración continua
 
