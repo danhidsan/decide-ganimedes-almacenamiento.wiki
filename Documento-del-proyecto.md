@@ -115,6 +115,55 @@ Este repositorio se compone de dos ficheros:
 
 #### Entorno de ejecución con Django
 
+Como segunda opción para ejecutar el sistema de Decide, es posible utilizar el servidor de desarrollo que proporciona Django. Este proceso es un poco mas largo pero es igualmente válido para el desarrollo en nuestra máquina local. Para ejecutar el sistema de Decide habrá que seguir los siguientes pasos.
+
+##### 1. Instalar las bases de datos
+
+En nuestro caso tendremos que instalar dos bases de datos, una base de datos PostgreSQL y otra base de datos MongoDB.
+
+- **MongoDB:** Para instalar MongoDB en los diferentes sistemas operativos existentes, habrá que consultar la documentación oficial que provee MongoDB. [Instalación de MongoDB](https://docs.mongodb.com/manual/installation/)
+- **PostgreSQL:** Para instalar PostgreSQL en los diferentes sistemas operativos consultar la documentación que proporciona PostgreSQL. [Instalación de PostgreSQL](https://www.postgresql.org/download/)
+
+##### 2. Ejecutar los comandos necesarios
+
+Una vez instaladas las dos bases de datos necesarias, habrá que ejecutar los siguientes comandos para poder desplegar nuestro sistema de Decide en local:
+
+Será necesario instalar las dependencias del proyecto, las cuales están en el
+fichero requirements.txt:
+
+    pip install -r requirements.txt
+
+Tras esto tendremos que crearnos nuestra base de datos con PostgreSQL:
+
+    sudo su - postgres
+    psql -c "create user decide with password 'decide'"
+    psql -c "create database decide owner decide"
+
+Entramos en la carpeta del proyecto (cd decide) y realizamos la creación de las migraciones:
+
+    ./manage.py makemigrations
+
+Situados en el mismo directorio decide, ejecutamos las migraciones para nuestra base de datos de PostgreSQL:
+
+    ./manage.py migrate
+
+Además habrá que hacer tambien las migraciones de MongoDB:
+
+    ./manage.py migrate --database=mongo
+
+Por último, ya podremos ejecutar el módulos o módulos seleccionados en la configuración de la
+siguiente manera:
+
+    ./manage.py runserver
+
+Para poder acceder a la administración del sistema tendremos que crearnos un usuario administrador de la siguiente forma:
+
+    ./manage.py createsuperuser
+
+Para ejecutar los test unitarios de nuestra aplicación habrá que ejecutar el siguiente comando:
+
+    ./manage.py test
+
 ## 6. Gestión de incidencias
 YA HECHO
 
