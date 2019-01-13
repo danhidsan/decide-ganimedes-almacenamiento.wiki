@@ -502,8 +502,8 @@ Como trabajo futuro se propone la implementación de las siguientes funcionalida
 
 - Implementación de MongoDB en el sistema completo.
 - Enviar notificación al usuario cuando se almacene su voto.  
-    [Link Issue](https://github.com/danhidsan/decide-ganimedes-almacenamiento/issues/13)
+    [Enlace de la incidencia](https://github.com/danhidsan/decide-ganimedes-almacenamiento/issues/13)
 - Comparte tu voto por las redes sociales.
-    [Link Issue](https//github.com/danhidsan/decide-ganimedes-almacenamiento/issues/17)
+    [Enlace de la incidencia](https//github.com/danhidsan/decide-ganimedes-almacenamiento/issues/17)
 - Despliegue del sistema Decide en una instancia EC2 de Amazon AWS.
 - Automatización del Despliegue en Amazon con Docker y herramientas de CI como pueden ser Travis CI, GitLab CI o Jenkins.
