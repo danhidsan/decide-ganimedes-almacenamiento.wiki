@@ -221,7 +221,7 @@ Para consultar toda la información relacionada con la gestión del código fuen
 
 ## 9. Gestión de la construcción e integración continua
 
-YA HECHO
+Para consultar toda la información relacionada con la gestión de la construcción e integración continua, acceder al documento de [Integración Continua](https://github.com/danhidsan/decide-ganimedes-almacenamiento/wiki/Integraci%C3%B3n-continua) que se encuentra en el menú de la parte superior derecha de esta wiki.
 
 ## 10. Gestión de liberaciones, despliegue y entregas
 
