@@ -1,5 +1,7 @@
 Para gestionar las incidencias dentro del grupo de trabajo, se ha decidido utilizar la gestión de incidencias utilizada en el repositorio común, con el fin de que estas incidencias puedan subir hacía el repositorio prinicipal y tener una estructura común a todos los equipos de trabajo del sub-grupo Decide-Ganímedes.
 
+En el caso de que una incidencia creada desde nuestro repositorio deba subir al repositorio general, se creará otra incidencia en el repositorio general referenciando a la de nuestro repositorio. Este proceso tambien se debe realizar en el sentido contrario, si se crea una incidencia desde el repositorio común y deba estar en nuestro repositorio, se deberá crear una incidencia en nuestro repositorio referenciando a la incidencia del repositorio común.
+
 Ademas de utilizar la gestión de incidencias del repositorio principal, hemos añadido las siguientes etiquetas:
 
 - "repo general". Esta etiqueta identificará a las incidencias que tenga que tengan que ver con incidencias que se han creado en el repositorio general, es dicir, incidencias que tendrán que ser integradas con otros sub-sistemas de Decide-Ganímedes.

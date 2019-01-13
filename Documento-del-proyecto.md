@@ -8,7 +8,7 @@
 **4.** Planificación del proyecto  
 **5.** Entorno de desarrollo  
 **6.** Gestión de incidencias  
-**7.** Gestión de depuración    
+**7.** Gestión de depuración
 **8.** Gestión del código fuente  
 **9.** Gestión de la construcción e integración continua  
 **10.** Gestión de liberaciones, despliegue y entregas  
@@ -29,9 +29,9 @@
 
 ## Enlaces de interés
 
--Presentación exlicativa sistema decide: [presentación](https://1984.lsi.us.es/wiki-egc/images/egc/6/6e/00-Decide1718.pdf)
+- Presentación exlicativa sistema decide: [presentación](https://1984.lsi.us.es/wiki-egc/images/egc/6/6e/00-Decide1718.pdf)
 
--Repositorio del grupo: [repositorio](https://github.com/danhidsan/decide-ganimedes-almacenamiento)
+- Repositorio del grupo: [repositorio](https://github.com/danhidsan/decide-ganimedes-almacenamiento)
 
 ## 1. Resumen
 
