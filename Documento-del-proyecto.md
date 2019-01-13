@@ -123,7 +123,7 @@ Los diferentes sistemas operativos que hemos utilizado en el proyecto se detalla
 | [Hidalgo Sánchez Noriega, Daniel](https://github.com/danhidsan)            | macOS Mojave 10.14.2 |
 | [Rodríguez Pérez Jośe Joaquín](https://github.com/joaquinperez94)          | Kubuntu 18.10              |
 | [Jiménez Vega María](https://github.com/marjimveg1)         | Ubuntu 18.04.1 LTS              |
-| [RGarcía Gallego Júlia](https://github.com/julgargal)         | Ubuntu 18.04.1 LTS              |
+| [García Gallego Júlia](https://github.com/julgargal)         | Ubuntu 18.04.1 LTS              |
 
 ### Entorno de ejecución en local
 
