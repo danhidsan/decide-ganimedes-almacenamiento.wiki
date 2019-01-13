@@ -316,16 +316,18 @@ Descargamos robo3T desde su pagina oficial.
     [https://robomongo.org/download](url)
 
 Una vez descargado dentro de la carpeta bin ejecutamos el programa **robo3t** haciendo doble click.
-La primera vez que lo abrimos tendremos que crear la conexión con los datos:
+La primera vez que lo abrimos nos encontramos una pantalla como aparece en la _Figura 7_ tendremos que crear la conexión con los datos:
 * Name: localhost
 * Address: localhost:27017
 
-![imagen](https://i.imgur.com/J46A938.png)
+![imagen](https://i.imgur.com/J46A938.png)  
+_Figura 7. Creación de la conexión en robo3T_    
 
 Cuando ya tenemos creada la conexión deberemos de crear nuestra base de datos en mongoDB. Click derecho sobre localhost y seleccionamos **Create Database** y donde tendremos que especificar solo el nombre de la base de datos. Como nombre ponemos **mongo**.
-Robo3T debería de quedar como se muestra en la imágen.
+Robo3T debería de quedar como se muestra en la _Figura 8_ .
 
-![imagen](https://i.imgur.com/E7DbDEz.png)
+![imagen](https://i.imgur.com/E7DbDEz.png)  
+_Figura 8. Estructura base de datos en mongo_    
 
 **4.** Instalamos conector djongo.
 
@@ -416,9 +418,10 @@ Para migrar la base de datos en una base de datos específica además de los com
 
     $ python manage.py migrate --database=mongo
 
-Una vez que hemos migrado ambas bases de datos, desde robo3T debería de quedarnos así:
+Una vez que hemos migrado ambas bases de datos, desde robo3T debería de quedarnos como se muestra en la _Figura 9_ :
 
-![imagen](https://i.imgur.com/E7Efs8L.png)
+![imagen](https://i.imgur.com/E7Efs8L.png)  
+_Figura 9. Esquema base de datos en mongo una vez migrada la base de datos _    
 
 **8.** Creamos un usuario para poder logearnos en el panel admin de Django.
 
@@ -431,7 +434,8 @@ Nos logeamos en el panel de administrador de django.
 
 Desde el panel de administración de django creamos:
 * Un usuario.
-![imagen](https://i.imgur.com/yPb5W2j.png)
+![imagen](https://i.imgur.com/yPb5W2j.png)  
+_Figura 10. Formulario creación usuario_    
 
 * Una pregunta y para una pregunta será necesario una votación.
 
