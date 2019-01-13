@@ -331,15 +331,17 @@ Crear clase **dbRouter.py** dentro del módulo sotore.
 **6.** Configuración ficheros settings
 En settings.py añadimos la base de datos MongoDB además de la de postreSQL:
 
-`DATABASES = {`
-    `'default': {`
-        `'ENGINE': 'django.db.backends.sqlite3',`
-        `'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),`
-    `},`
-    `'mongo': {`
-        `'ENGINE': 'djongo',`
-        `'NAME': 'mongo',`
-    `}`
+```
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
+    },
+    'mongo': {
+        'ENGINE': 'djongo',
+        'NAME': 'mongo',
+    }
+```
 
 Además debemos de añadir:
 
@@ -347,15 +349,19 @@ Además debemos de añadir:
 
 En local_settings.py también ponemos lo que hemos puesto en el settings.py
 
-`DATABASES = {`
-    `'default': {`
-        `'ENGINE': 'django.db.backends.sqlite3',`
-        `'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),`
-    `},`
-    `'mongo': {`
-        `'ENGINE': 'djongo',`
-        `'NAME': 'mongo',`
-    `}`
+```
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
+    },
+    'mongo': {
+        'ENGINE': 'djongo',
+        'NAME': 'mongo',
+    }
+```
+
+
 
 ## 13. Conclusiones y trabajo futuro
 
