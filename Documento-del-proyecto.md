@@ -476,7 +476,7 @@ _Figura 17. Colección de usuarios almacenados_
 
 **10.** Creación del pull request 
 Esto es necesario ara que el coordinador testee la issue y así pueda comprobar que funciona correctamente para luego mergearla con master y así subirla al repositorio padre.
-Una vez mergeada nuestra rama con master nos situamos sobre la pestaña **Pull requests** y seleccionamos **New pull request y nos saldrá una pantalla como se ve en la _Figura 18_ ** 
+Una vez mergeada nuestra rama con master nos situamos sobre la pestaña **Pull requests** y seleccionamos **New pull request** y nos saldrá una pantalla como se ve en la _Figura 18_ . 
 Donde seleccionaremos las opciones:
 * base fork: danhidsan/decide-ganimedes-almacenamiento
 * base: master
