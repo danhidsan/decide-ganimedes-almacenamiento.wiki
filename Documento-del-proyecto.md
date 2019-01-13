@@ -51,8 +51,9 @@ Las copias de seguridad de base de datos también son un punto muy importante en
 
 ## 3. Descripción del sistema
 
-Decide Ganimedes Almacenamiento es una aplicación web desarrollada en lenguaje Python bajo el framework de Django enfocado a realizar votaciones. La aplicación se constituye por varios módulos independientes interconectados entre sí.
-![image](https://i.imgur.com/jlC7VmX.jpg)
+Decide Ganimedes Almacenamiento es una aplicación web desarrollada en lenguaje Python bajo el framework de Django enfocado a realizar votaciones. La aplicación se constituye por varios módulos independientes interconectados entre sí como se puede ver en la Figura 1.
+![image](https://i.imgur.com/jlC7VmX.jpg)  
+_Figura 1: Esquema de los módulos del sistema Decide_   
 
 - Base: Implementa funcionalidades comunes.
 - Authentication: Mediante el que los usuarios pueden autenticarse.
