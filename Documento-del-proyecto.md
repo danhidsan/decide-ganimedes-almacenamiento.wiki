@@ -6,9 +6,9 @@
 **2.** Introducción y contexto  
 **3.** Descripción del sistema  
 **4.** Planificación del proyecto  
-**5.** Entorno de desarrollo
-**6.** Gestión de incidencias
-**7.** Gestión de depuración  
+**5.** Entorno de desarrollo  
+**6.** Gestión de incidencias  
+**7.** Gestión de depuración    
 **8.** Gestión del código fuente  
 **9.** Gestión de la construcción e integración continua  
 **10.** Gestión de liberaciones, despliegue y entregas  
@@ -212,6 +212,85 @@ Para explicar el mapa de herramientas, empezaremos por referirnos a los artefact
 
 
 ## 12. Ejercicio de propuesta de cambio
+Para la ejecución del ejercicio propuesto será necesario tener configurado el entorno de desarrollo tal y como se explica en dicho apartado.
+
+### Ejercicio propuesto
+Implementar en el sistema base de decide el almacenamiento de votos en una base de datos NoSQL como es mongoDB.
+
+#### Paso 1. Abrir una incidencia y ponerla en proceso.
+El primer paso para resolver el ejercicio será crear una incidencia donde quede reflejado lo que se va hacer y además se deberán de añadir etiquetas como:
+* **Assignes:** Deberemos de asignarnos a nosotros la issue además quien vaya a realizarnos el seguimiento.
+* **Labels:** Elegir la etiqueta mejora al ser una mejora.
+* **Projects:** Elegimos nuestro proyecto.
+* **Milestone:** Elegimos M3.
+
+![imagen](https://i.imgur.com/6oYTclD.png)
+
+Una vez creada la incidencia habrá que añadirla al tablero kanban de gitHub para más tarde establecerla como en proceso.
+Para añadirla al tablero tendremos que irnos a la pestaña Projects, en esta pestaña veremos una opción de **Add cards** , donde podremos ver nuestra issue creada y tendremos que arrastrarla a la columna **In Progress** .
+
+![imagen](https://i.imgur.com/voRqBIC.png)
+
+#### Paso 2. Implementación de la solución
+Una vez la issue se encuentra en la columna **In Progress** ya podemos empezar a trabajar en su solución y lo primero que tendremos que hacer es crearnos una rama nueva a partir de la de master.
+Para asegurarnos de ello ejecutamos los comandos:
+
+**************************** REFERENCIAR COMO PREPARAR UNA RAMA A PARTIR DE MASTER
+
+Cuando ya tenemos nuestra rama creada podemos empezar a trabajar en la solución.  
+**1.** Descargamos mongodb desde la página oficial.  
+
+    [https://www.mongodb.com/download-center/community](url)  
+
+**2.** Extraemos mongoDB y lo instalamos.  
+
+    tar -zxvf robo3t-1.2.1-linux-x86_64-3e50a65.tar.gz  
+    dpkg -i mongodb-org-server_4.0.5_amd64.deb
+
+Una vez instalado podemos comprobar que este correctamente funcionando con el comando:  
+
+    systemctl status mongodb
+
+Debería de salirnos por pantalla:  
+```
+● mongodb.service - An object/document-oriented database
+   Loaded: loaded (/lib/systemd/system/mongodb.service; enabled; vendor preset: enabled)
+   Active: active (running) since Fri 2018-12-28 15:31:35 WET; 1h 21min ago
+     Docs: man:mongod(1)
+ Main PID: 1234 (mongod)
+    Tasks: 35 (limit: 4915)
+   CGroup: /system.slice/mongodb.service
+           └─1234 /usr/bin/mongod --unixSocketPrefix=/run/mongodb --config /etc/mongodb.conf
+dic 28 15:31:35 joaquin-SATELLITE-L850-1RZ systemd[1]: Started An object/document-oriented database.
+
+```
+-Para comprobar el puerto donde está ejecutándose mongo: 
+ 
+    mongo --eval 'db.runCommand({ connectionStatus: 1 })'
+
+**3.** Instalamos interfaz gráfica
+Descargamos robo3T desde su pagina oficial.
+
+    [https://robomongo.org/download](url)
+
+Una vez descargado dentro de la carpeta bin ejecutamos el programa **robo3t** haciendo doble click.
+La primera vez que lo abrimos tendremos que crear la conexión con los datos:
+* Name: localhost
+* Address: localhost:27017
+
+![imagen](https://i.imgur.com/J46A938.png)
+
+Cuando ya tenemos creada la conexión deberemos de crear nuestra base de datos en mongoDB. Click derecho sobre localhost y seleccionamos **Create Database** y donde tendremos que especificar solo el nombre de la base de datos. Como nombre ponemos **mongo**.
+Robo3T debería de quedar como se muestra en la imágen.
+
+![imagen](https://i.imgur.com/E7DbDEz.png)
+
+**4.** Instalamos conector djongo.
+
+    pip install djongo
+
+**5.** Clase Router
+Para implementar mongoDB simultáneamente con postgreSQL, tendremos que configurar un router para que atienda todas las llamadas que se hagan al modulo store, mientras los demás módulos seguirán trabajando con postgreSQL.
 
 ## 13. Conclusiones y trabajo futuro
 
