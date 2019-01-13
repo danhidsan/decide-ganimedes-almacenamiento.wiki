@@ -27,8 +27,9 @@
 - Rodriguez Pérez, Jose Joaquin:
 
 ## Enlaces de interés
+* Presentación exlicativa sistema decide: [presentación](https://1984.lsi.us.es/wiki-egc/images/egc/6/6e/00-Decide1718.pdf)
 
-* [Repositorio del Grupo](https://github.com/danhidsan/decide-ganimedes-almacenamiento)
+* Repositorio del grupo: [repositorio](https://github.com/danhidsan/decide-ganimedes-almacenamiento)
 
 ## Resumen
 En el trabajo llevado a cabo por Decide Ganimedes Almacenamiento se ha gestionado todo lo relacionado con la base de datos que ya estaba implementada en el sistema, así como la nueva base de datos que ha sido implementada.
