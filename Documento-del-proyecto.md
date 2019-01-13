@@ -262,10 +262,7 @@ Para añadirla al tablero tendremos que irnos a la pestaña Projects, en esta pe
 ![imagen](https://i.imgur.com/voRqBIC.png)
 
 #### Paso 2. Implementación de la solución
-Una vez la issue se encuentra en la columna **In Progress** ya podemos empezar a trabajar en su solución y lo primero que tendremos que hacer es crearnos una rama nueva a partir de la de master.
-Para asegurarnos de ello ejecutamos los comandos:
-
-**************************** REFERENCIAR COMO PREPARAR UNA RAMA A PARTIR DE MASTER
+Una vez la issue se encuentra en la columna **In Progress** ya podemos empezar a trabajar en su solución y lo primero que tendremos que hacer es crearnos una rama nueva a partir de la de master, tal y como se explica en el apartado de crear una rama a partir de master del [documento de gestión de ramas](https://github.com/danhidsan/decide-ganimedes-almacenamiento/wiki/Gesti%C3%B3n-de-ramas).
 
 Cuando ya tenemos nuestra rama creada podemos empezar a trabajar en la solución.  
 **1.** Descargamos mongodb desde la página oficial.  
@@ -447,8 +444,7 @@ Comprobamos por ejemplo que la colección **auth_user** continua vacía ya que l
 
 ![imagen](https://i.imgur.com/fqNtcxS.png)
 
-**10.** Mergear rama con master 
-****************************** AQUI HACEMOS REFERENCIA A CÓMO SE MERGEA CON MASTER EN GESTIÓN DE CÓDIGO
+**10.** Mergear rama con master, tal y como se explica en el apartado de la union de nuestros cambios con master del [documento de gestión de ramas](https://github.com/danhidsan/decide-ganimedes-almacenamiento/wiki/Gesti%C3%B3n-de-ramas).
 
 **10.** Creación del pull request 
 Esto es necesario ara que el coordinador testee la issue y así pueda comprobar que funciona correctamente para luego mergearla con master y así subirla al repositorio padre.
