@@ -206,7 +206,7 @@ Para la edición del código fuente no se han seleccionado ninguna herramienta e
 
 Aunque la gestión de las bases de datos también debe ir ajustada a las preferencias del desarrollador, desde nuestro equipo de trabajo se han selecionado 2 herramientas como recomendación.
 
-**1.** **Robo3T:** Para la gestión de bases de datos MongoDB. Anteriormente llamado RoboMongo, Robo3T es una gestor visual de bases de datos no relacionales con MongoDB, en el cual vamos a poder manipular todas nuestras colecciones y documentos. Para mas información sobre la herramienta y su descarga acceder a la [pagina oficial]([pagina oficial](https://robomongo.org/) de Robo3T
+**1.** **Robo3T:** Para la gestión de bases de datos MongoDB. Anteriormente llamado RoboMongo, Robo3T es una gestor visual de bases de datos no relacionales con MongoDB, en el cual vamos a poder manipular todas nuestras colecciones y documentos. Para mas información sobre la herramienta y su descarga acceder a la[pagina oficial](https://robomongo.org/) de Robo3T
 
 **1.** **DataGrip:** Para la gestión de bases de datos relacionales. Es un IDE unicamente dedicado a la gestión de bases de datos relacionales, creado por la empresa JetBrains para los profesionales de las bases de datos SQL.  Para mas información sobre la herramienta y su descarga acceder a la [pagina oficial]([pagina oficial](https://www.jetbrains.com/datagrip/) de JetBrains.
 
