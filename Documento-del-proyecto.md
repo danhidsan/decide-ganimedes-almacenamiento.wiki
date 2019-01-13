@@ -220,7 +220,7 @@ Para asegurarnos de ello ejecutamos los comandos:
 **************************** REFERENCIAR COMO PREPARAR UNA RAMA A PARTIR DE MASTER
 
 Cuando ya tenemos nuestra rama creada podemos empezar a trabajar en la solución.  
-**1.** Descargamos mongodb desde la página oficial.
+**1.** Descargamos mongodb desde la página oficial.  
     [https://www.mongodb.com/download-center/community](url)  
 
 **2.** Extraemos mongoDB y lo instalamos.  
@@ -247,7 +247,7 @@ dic 28 15:31:35 joaquin-SATELLITE-L850-1RZ systemd[1]: Started An object/documen
 ```
 -Para comprobar el puerto donde está ejecutándose mongo: 
  
-   mongo --eval 'db.runCommand({ connectionStatus: 1 })'
+    mongo --eval 'db.runCommand({ connectionStatus: 1 })'
 
 **3.** Instalamos interfaz gráfica
 *
