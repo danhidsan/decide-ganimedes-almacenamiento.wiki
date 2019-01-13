@@ -31,7 +31,7 @@
 
 * Repositorio del grupo: [repositorio](https://github.com/danhidsan/decide-ganimedes-almacenamiento)
 
-## Resumen
+## 1. Resumen
 En el trabajo llevado a cabo por Decide Ganimedes Almacenamiento se ha gestionado todo lo relacionado con la base de datos que ya estaba implementada en el sistema, así como la nueva base de datos que ha sido implementada.
 Se han llevado a cabo mejoras como:
 * La implementación de llamadas API por la que se realizan consultas mediante el método GET al modulo store y se devuelve los datos solicitados.
@@ -39,13 +39,13 @@ Se han llevado a cabo mejoras como:
 * Implementación de una nueva base de datos NoSQL como es MongoDB trabajando simultáneamente con PostgreSQL.
 * Se ha desplegado el sistema en Amazon AWS.
 
-## Introducción y contexto
+## 2. Introducción y contexto
 Los sistemas de almacenamiento  cada vez cobran más importancia debido a la gran cantidad de datos que se generan. Los dos tipos principales de base de datos en la actualidad son SQL y NoSQL, este último con una tendencia al alza debido a su gran escalabilidad y rendimiento que ofrecen frente a las base de datos SQL.
 Es por ello que se ha decido implementar en el sistema decide, una base de datos NoSQL como es mongoDB, así conseguiremos aumentar el rendimiento del sistema y, además, será un sistema mucho más flexible a la hora de almacenar votos.
 Como cambiar la estructura de un sistema completo ya implementado para todos sus módulos en lo que a sistema de almacenamiento se refiere era una tarea muy compleja, se decidió implementar mongoDB para un sólo módulo, así, el sistema trabajaría con mongoDB(NoSQL) y postgreSQL(SQL) simultáneamente.
 Las copias de seguridad de base de datos también son un punto muy....
 
-## Descripción del sistema
+## 3. Descripción del sistema
 Decide Ganimedes Almacenamiento es una aplicación web desarrollada en lenguaje Python bajo el framework de Django enfocado a realizar votaciones. La aplicación se constituye por varios módulos independientes interconectados entre sí.
 ![image](https://i.imgur.com/jlC7VmX.jpg)
 * Base: Implementa funcionalidades comunes.
@@ -57,7 +57,7 @@ Decide Ganimedes Almacenamiento es una aplicación web desarrollada en lenguaje 
 * Postprocesado: Con los números obtenidos en el recuento se genera un resultado coherente.
 * Visualización: Visualizador de los datos emitidos por postprocesado.
 
-## Planificación del proyecto
+## 4. Planificación del proyecto
 Con respecto a la planificación se han tenido en cuenta las distintas ponderaciones que cada integrante del grupo había elegido para el proyecto:  
 
 | Integrante        | Nivel Implicación |
@@ -76,7 +76,7 @@ Una vez sabíamos qué implicación tenía cada integrante, el reparto de tareas
 
 
 
-## Entorno de desarrollo
+## 5. Entorno de desarrollo
 El entorno de desarrollo elegido ha sido PyCharm 2018.3 (Professional Edition) en la build #PY-183.4284.139 con la licencia de la Universidad de Sevilla.
 * [PyCharm 2018](https://www.jetbrains.com/pycharm/download/download-thanks.html)
 
@@ -117,20 +117,20 @@ Una vez que confirmamos el registro nos logeamos en nuestra cuenta de PyCharm pa
 Cuando tenemos nuestra licencia abrimos PyCharm para introducirla y registrar nuestro producto.En la pestaña Help, luego en Register y ya tendríamos el producto registrado.
 ![image](https://i.imgur.com/pjK8A7Q.jpg)
 
-## Gestión de incidencias
+## 6. Gestión de incidencias
 YA HECHO
 
-## Gestión de depuración
+## 7. Gestión de depuración
 
-## Gestión del código fuente
+## 8. Gestión del código fuente
 YA HECHO
 
-## Gestión de la construcción e integración continua
+## 9. Gestión de la construcción e integración continua
 YA HECHO
 
-## Gestión de liberaciones, despliegue y entregas
+## 10. Gestión de liberaciones, despliegue y entregas
 
-## Mapa de herramientas
+## 11. Mapa de herramientas
 
 ![imagen](./images/tools.jpg)
 
@@ -146,6 +146,6 @@ Para explicar el mapa de herramientas, empezaremos por referirnos a los artefact
 - **Heroku:** Heroku es utilizado para desplegar el sistema. Como las demas herramientas, esta relacionado con GitHub a través de un "web hook". Como se ha mencionado antes, al haber un cambio en "master" Heroku realiza un despliegue en producción de nuestro sistema.
 
 
-## Ejercicio de propuesta de cambio
+## 12. Ejercicio de propuesta de cambio
 
-## Conclusiones y trabajo futuro
+## 13. Conclusiones y trabajo futuro
