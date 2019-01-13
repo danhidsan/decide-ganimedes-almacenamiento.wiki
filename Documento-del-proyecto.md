@@ -293,8 +293,8 @@ Robo3T debería de quedar como se muestra en la imágen.
 Para implementar mongoDB simultáneamente con postgreSQL, tendremos que configurar un router para que atienda todas las llamadas que se hagan al modulo store, mientras los demás módulos seguirán trabajando con postgreSQL.
 Crear clase **dbRouter.py** dentro del módulo sotore.
 
-class StoreDBRouter(object):
-    def db_for_read(self, model, **hints):
+`class StoreDBRouter(object):  
+    def db_for_read(self, model, **hints):  
         """
         Attempts to read auth models go to auth_db.
         """
@@ -326,7 +326,36 @@ class StoreDBRouter(object):
         """
         if app_label == 'store':
             return db == 'mongo'
-        return None
+        return None`
+
+**6.** Configuración ficheros settings
+En settings.py añadimos la base de datos MongoDB además de la de postreSQL:
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
+    },
+    'mongo': {
+        'ENGINE': 'djongo',
+        'NAME': 'mongo',
+    }
+
+Además debemos de añadir:
+
+    DATABASE_ROUTERS = ['store.dbRouter.StoreDBRouter']
+
+En local_settings.py también ponemos lo que hemos puesto en el settings.py
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
+    },
+    'mongo': {
+        'ENGINE': 'djongo',
+        'NAME': 'mongo',
+    }
 
 ## 13. Conclusiones y trabajo futuro
 
