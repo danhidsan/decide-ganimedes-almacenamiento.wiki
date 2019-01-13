@@ -470,20 +470,21 @@ _Figura 16. Colección de votos almacenados_
 Comprobamos por ejemplo que la colección **auth_user** continua vacía como se puede ver en la _Figura 17_ ya que los usuarios como se ha mencionado anteriormente se almacenan en postgreSQL.
 
 ![imagen](https://i.imgur.com/fqNtcxS.png)  
-_Figura 17. Colección de usuarios almacenados_
+_Figura 17. Colección de usuarios almacenados_    
 
 **10.** Mergear rama con master, tal y como se explica en el apartado de la union de nuestros cambios con master del [documento de gestión de ramas](https://github.com/danhidsan/decide-ganimedes-almacenamiento/wiki/Gesti%C3%B3n-de-ramas).
 
 **10.** Creación del pull request 
 Esto es necesario ara que el coordinador testee la issue y así pueda comprobar que funciona correctamente para luego mergearla con master y así subirla al repositorio padre.
-Una vez mergeada nuestra rama con master nos situamos sobre la pestaña **Pull requests** y seleccionamos **New pull request** 
+Una vez mergeada nuestra rama con master nos situamos sobre la pestaña **Pull requests** y seleccionamos **New pull request y nos saldrá una pantalla como se ve en la _Figura 18_ ** 
 Donde seleccionaremos las opciones:
 * base fork: danhidsan/decide-ganimedes-almacenamiento
 * base: master
 * head fork: danhidsan/decide-ganimedes-almacenamiento
 * compare: nombre_rama
 
-![imagen](https://i.imgur.com/os2MpEk.png)
+![imagen](https://i.imgur.com/os2MpEk.png)  
+_Figura 18. Esquema para crear pull request_    
 
 Una vez seleccionado pinchamos en **Create pull request** y aquí tendremos que seguir la plantilla de creación de pull request. 
 
@@ -509,9 +510,10 @@ Una vez seleccionado pinchamos en **Create pull request** y aquí tendremos que 
 #### Nuevas variables de entorno
 ```
 
-Quedaría como se muestra en la imagen:
+Quedaría como se muestra en la _Figura 19_ :
 
-![imagen](https://i.imgur.com/y16jlAn.png)
+![imagen](https://i.imgur.com/y16jlAn.png)  
+_Figura 19. Petición de pull request_    
 
 Sólo quedaría que nuestro coordinador aceptase este pull request para así subirlo al repositorio padre.
 
