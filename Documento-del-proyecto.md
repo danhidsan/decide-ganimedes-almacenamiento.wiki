@@ -263,6 +263,9 @@ La primera vez que lo abrimos tendremos que crear la conexión con los datos:
 ![imagen](https://i.imgur.com/J46A938.png)
 
 Cuando ya tenemos creada la conexión deberemos de crear nuestra base de datos en mongoDB. Click derecho sobre localhost y seleccionamos **Create Database** y donde tendremos que especificar solo el nombre de la base de datos. Como nombre ponemos **mongo**.
+Robo3T debería de quedar como se muestra en la imágen.
+
+![imagen](https://i.imgur.com/E7DbDEz.png)
 
 **4.** Instalamos conector djongo.
 
