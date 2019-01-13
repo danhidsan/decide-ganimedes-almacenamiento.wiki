@@ -261,18 +261,20 @@ Para la ejecución del ejercicio propuesto será necesario tener configurado el 
 Implementar en el sistema base de decide el almacenamiento de votos en una base de datos NoSQL como es mongoDB.
 
 #### Paso 1. Abrir una incidencia y ponerla en proceso.
-El primer paso para resolver el ejercicio será crear una incidencia donde quede reflejado lo que se va hacer y además se deberán de añadir etiquetas como:
+El primer paso para resolver el ejercicio será crear una incidencia como se puede ver en la _Figura 5_ , donde quede reflejado lo que se va hacer y además se deberán de añadir etiquetas como:
 * **Assignes:** Deberemos de asignarnos a nosotros la issue además quien vaya a realizarnos el seguimiento.
 * **Labels:** Elegir la etiqueta mejora al ser una mejora.
 * **Projects:** Elegimos nuestro proyecto.
 * **Milestone:** Elegimos M3.
 
-![imagen](https://i.imgur.com/6oYTclD.png)
+![imagen](https://i.imgur.com/6oYTclD.png)  
+_Figura 5. Creación de una issue_    
 
-Una vez creada la incidencia habrá que añadirla al tablero kanban de gitHub para más tarde establecerla como en proceso.
+Una vez creada la incidencia habrá que añadirla al tablero kanba de gitHub como se puee ver en la _Figura 6_ para más tarde establecerla como en proceso.
 Para añadirla al tablero tendremos que irnos a la pestaña Projects, en esta pestaña veremos una opción de **Add cards** , donde podremos ver nuestra issue creada y tendremos que arrastrarla a la columna **In Progress** .
 
-![imagen](https://i.imgur.com/voRqBIC.png)
+![imagen](https://i.imgur.com/voRqBIC.png)  
+_Figura 6. Tablero kanban de github_    
 
 #### Paso 2. Implementación de la solución
 Una vez la issue se encuentra en la columna **In Progress** ya podemos empezar a trabajar en su solución y lo primero que tendremos que hacer es crearnos una rama nueva a partir de la de master, tal y como se explica en el apartado de crear una rama a partir de master del [documento de gestión de ramas](https://github.com/danhidsan/decide-ganimedes-almacenamiento/wiki/Gesti%C3%B3n-de-ramas).
