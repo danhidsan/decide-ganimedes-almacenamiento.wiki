@@ -199,6 +199,7 @@ Para ejecutar los test unitarios de nuestra aplicación habrá que ejecutar el s
 Para la edición del código fuente no se han seleccionado ninguna herramienta en concreto, y se ha dejado a elección del desarrollador. Aunque no nos hayamos decantado por alguna herramienta, si que se ha recomendado dos herramientas para desarrollar en Python.
 
 **1.** **PyCharm:** Es uno de los entornos de desarrollo más completos para Python. Es parte del suite de herramientas de programación ofrecidas por JetBrains, que cuenta con entornos para construir código en distintos idiomas como PHP, Ruby, C y Java. Para mas información sobre la herramienta y su Descargar entrar en la [pagina oficial](https://www.jetbrains.com/pycharm/) de JetBrains.
+
 **2.** **Visual Studio Code:** Visual Studio Code es un editor de código fuente desarrollado por Microsoft para Windows , Linux y macOS. Incluye soporte para la depuración, control integrado de Git , resaltado de sintaxis, finalización inteligente de código, fragmentos y refactorización de código. Además, es un IDE muy personalizable, pudiendo instalar diferentes temas y plugins desarrollados por la comunidad de desarrollo. Para mas información sobre la herramienta y su descarga acceder a la [pagina oficial]([pagina oficial](https://code.visualstudio.com/) de Visual Studio Code.
 
 ### Entorno para la gestión de las bases de datos
@@ -320,7 +321,7 @@ Robo3T debería de quedar como se muestra en la imágen.
 Para implementar mongoDB simultáneamente con postgreSQL, tendremos que configurar un router para que atienda todas las llamadas que se hagan al modulo store, mientras los demás módulos seguirán trabajando con postgreSQL.
 Crear clase **dbRouter.py** dentro del módulo sotore.
 
-```
+```python
 class StoreDBRouter(object):
     def db_for_read(self, model, **hints):
         """
