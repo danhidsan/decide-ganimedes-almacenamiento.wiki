@@ -184,7 +184,8 @@ Como conclusiones por parte de los integrantes del grupo de trabajo durante el d
 * Todos los integrantes ya hemos realizado trabajos en grupos prácticamente desde primer curso del grado, entonces no nos ha resultado complicado gestionarnos y comunicarnos entre nosotros.
 
 Como trabajo futuro se propone la realización de las siguientes funcionalidades:
-* Integración por completo en el sistema de una base de datos NoSQL como es mongoDB.
-* Enviar notificación al usuario cuando se almacene su voto (No realizada por falta de tiempo). [link issue](https://github.com/danhidsan/decide-ganimedes-almacenamiento/issues/13)
-* 
-
+* Integración por completo en el sistema de una base de datos NoSQL como es mongoDB. 
+* Enviar notificación al usuario cuando se almacene su voto. (No realizada por falta de tiempo).  
+    [Link Issue](https://github.com/danhidsan/decide-ganimedes-almacenamiento/issues/13)
+* Comparte tu voto por las redes sociales. (No realizada por falta de tiempo).   
+    [Link Issue](https//github.com/danhidsan/decide-ganimedes-almacenamiento/issues/17)
