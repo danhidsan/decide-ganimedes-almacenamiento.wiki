@@ -43,7 +43,7 @@ Se han llevado a cabo mejoras como:
 Los sistemas de almacenamiento  cada vez cobran más importancia debido a la gran cantidad de datos que se generan. Los dos tipos principales de base de datos en la actualidad son SQL y NoSQL, este último con una tendencia al alza debido a su gran escalabilidad y rendimiento que ofrecen frente a las base de datos SQL.
 Es por ello que se ha decido implementar en el sistema decide, una base de datos NoSQL como es mongoDB, así conseguiremos aumentar el rendimiento del sistema y, además, será un sistema mucho más flexible a la hora de almacenar votos.
 Como cambiar la estructura de un sistema completo ya implementado para todos sus módulos en lo que a sistema de almacenamiento se refiere era una tarea muy compleja, se decidió implementar mongoDB para un sólo módulo, así, el sistema trabajaría con mongoDB(NoSQL) y postgreSQL(SQL) simultáneamente.
-Las copias de seguridad de base de datos también son un punto muy....
+Las copias de seguridad de base de datos también son un punto muy importante en la actualidad, ya que los datos tienen un gran valor y no se debe de minimizar el riesgo a la pérdida por completo de ellos. Es por ello que se ha implementado la posibilidad de realizar backups de la base de datos para, en caso de pérdida de datos u otros errores que nos hicieran perder la información, pudiésemos recuperarla.
 
 ## 3. Descripción del sistema
 Decide Ganimedes Almacenamiento es una aplicación web desarrollada en lenguaje Python bajo el framework de Django enfocado a realizar votaciones. La aplicación se constituye por varios módulos independientes interconectados entre sí.
