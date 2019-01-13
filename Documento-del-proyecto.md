@@ -221,9 +221,9 @@ En cuanto a la gestión de depuración no se ha establecido explícitamente dich
 Si el integrante se encontraba con algún error en su implementación o necesitaba ayuda, lo escribía en dicha issue para informar al resto del equipo y que supiesen el estado de la tarea o los problemas con los que se encontraba.
 Una vez el equipo era consciente de problema que tenía el integrante, ya podían darle feedback al respecto y así ayudar a la implementación de la mejora.
 
-Ejemplo de conversión issue:
-![imagen](https://i.imgur.com/LEPlpnE.png)
-
+En la _Figura 3_ se puede ver un ejemplo de una conversación en una issue:
+![imagen](https://i.imgur.com/LEPlpnE.png)  
+_Figura 3. Conversación mantenida en una issue durante su desarrollo_
 
 ## 8. Gestión del código fuente
 
@@ -240,9 +240,9 @@ Para consultar toda la información realacionada con la gestión del despliegue 
 ## 11. Mapa de herramientas
 
 ![imagen](./images/tools.jpg)  
-_Figura 3. Estructura del mapa herramientas_    
+_Figura 4. Estructura del mapa herramientas_    
 
-Para explicar el mapa de herramientas(Figura 3), empezaremos por referirnos a los artefactos que estan en local y terminaremos explicando los artefactos que usamos en el Cloud.
+Para explicar el mapa de herramientas(Figura 4), empezaremos por referirnos a los artefactos que estan en local y terminaremos explicando los artefactos que usamos en el Cloud.
 
 - **Codigo fuente de Decide:** es la carpeta local en la que se encuentra nuestro código fuente almacenado dentro de nuestro equipo.
 - **Entorno de desarrollo con Docker:** Con este entorno tendríamos una de las formas para ejecutar nuestro código en local. Este entorno de desarrollo se utilizaría tal y como se explica en el apartado "Entorno de desarrollo" de este documento.
