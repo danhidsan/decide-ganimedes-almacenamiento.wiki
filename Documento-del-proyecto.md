@@ -376,13 +376,46 @@ Una vez que hemos migrado ambas bases de datos, desde robo3T debería de quedarn
 
 ![imagen](https://i.imgur.com/E7Efs8L.png)
 
-**8.**Creamos un usuario para poder logearnos en el panel admin de Django.
+**8.** Creamos un usuario para poder logearnos en el panel admin de Django.
 
     python3 manage.py createsuperuser
 
-**9.**Testeamos que el sistema funcione correctamente
+**9.** Testeamos que el sistema funcione correctamente
 Nos logeamos en el panel de administrador de django.
 
+    python manage.py runserver
+
+Desde el panel de administración de django creamos:
+* Un usuario.
+![imagen](https://i.imgur.com/yPb5W2j.png)
+
+* Una pregunta y para una pregunta será necesario una votación.
+
+![imagen](https://i.imgur.com/MsxvFyz.png)
+
+![imagen](https://i.imgur.com/Apy47PZ.png)
+
+Una vez creada la votación la damos a **start voting** para así empezar la votación.
+![imagen](https://i.imgur.com/HlvYxRV.png)
+
+* Añadimos usuario creado al censo
+![imagen](https://i.imgur.com/9pEGpTm.png)
+
+Cuando ya hemos creado todos los registros votamos accediendo a la url:
+
+    http://localhost:8000/booth/1/
+
+Realizamos voto
+![imagen](https://i.imgur.com/1FW5LFy.png)
+
+Ahora solo nos queda ir a robo3T para comprobar que el voto se ha guardado correctamente en la base de datos MongoDB, mientras que por ejemplo los usuarios no, ya que estos se siguen almacenando en postgreSQL.
+Pinchamos dos veces sobre la colección **store_vote** que es donde se almacenan los votos.
+
+![imagen](https://i.imgur.com/V3pNGKY.png)
+
+Comprobamos por ejemplo que la colección **auth_user** continua vacía ya que los usuarios como se ha mencionado anteriormente se almacenan en postgreSQL.
+
+![imagen](https://i.imgur.com/fqNtcxS.png)
 
 ## 13. Conclusiones y trabajo futuro
 
