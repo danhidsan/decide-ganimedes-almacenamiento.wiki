@@ -438,6 +438,50 @@ Comprobamos por ejemplo que la colección **auth_user** continua vacía ya que l
 
 ![imagen](https://i.imgur.com/fqNtcxS.png)
 
+**10.** Mergear rama con master 
+****************************** AQUI HACEMOS REFERENCIA A CÓMO SE MERGEA CON MASTER EN GESTIÓN DE CÓDIGO
+
+**10.** Creación del pull request 
+Esto es necesario ara que el coordinador testee la issue y así pueda comprobar que funciona correctamente para luego mergearla con master y así subirla al repositorio padre.
+Una vez mergeada nuestra rama con master nos situamos sobre la pestaña **Pull requests** y seleccionamos **New pull request** 
+Donde seleccionaremos las opciones:
+* base fork: danhidsan/decide-ganimedes-almacenamiento
+* base: master
+* head fork: danhidsan/decide-ganimedes-almacenamiento
+* compare: nombre_rama
+
+![imagen](https://i.imgur.com/os2MpEk.png)
+
+Una vez seleccionado pinchamos en **Create pull request** y aquí tendremos que seguir la plantilla de creación de pull request. 
+
+```
+#### ¿Que hace este pull request?
+
+[Link de la incidencia](LINK_TO_STORY)
+
+##### ¿Por que estas haciendo el pull request?. Contexto del pull request.
+
+#### ¿Por dónde debe empezar el revisor?
+
+#### Pasos para la realización de pruebas
+
+#### Capturas de pantalla
+
+---
+
+#### Cambios en la base de datos
+
+#### Instrucciones de despliegue
+
+#### Nuevas variables de entorno
+```
+
+Quedaría como se muestra en la imagen:
+
+![imagen](https://i.imgur.com/y16jlAn.png)
+
+Sólo quedaría que nuestro coordinador aceptase este pull request para así subirlo al repositorio padre.
+
 ## 13. Conclusiones y trabajo futuro
 
 Como conclusiones por parte de los integrantes del grupo de trabajo durante el desarrollo podemos decir que:
