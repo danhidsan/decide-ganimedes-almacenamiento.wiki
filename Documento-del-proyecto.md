@@ -137,7 +137,7 @@ Durante el comienzo del proyecto algunos integrantes del grupo tuvieron bastante
 Como este entorno de desarrollo iba a ser utilizada a elección del desarrollador, no se ha incluido en el repositorio de código de Decide, con el fin de evitar conflictos a la hora de integrarnos con los demas grupos. Por tanto, se decidió subir el entorno a un repositorio a parte llamado [decide-docker-dev-enviroment](https://github.com/danhidsan/decide-docker-dev-enviroment).
 
 ![Repositorio Entorno de desarrollo](./images/docker-dev.png)  
-_Figura 1. Estructura repositorio llamado decide-docker-dev-enviroment._    
+_Figura 2. Estructura repositorio llamado decide-docker-dev-enviroment._    
 
 Este repositorio se compone de dos ficheros:
 
@@ -239,9 +239,10 @@ Para consultar toda la información realacionada con la gestión del despliegue 
 
 ## 11. Mapa de herramientas
 
-![imagen](./images/tools.jpg)
+![imagen](./images/tools.jpg)  
+_Figura 3. Estructura del mapa herramientas_    
 
-Para explicar el mapa de herramientas, empezaremos por referirnos a los artefactos que estan en local y terminaremos explicando los artefactos que usamos en el Cloud.
+Para explicar el mapa de herramientas(Figura 3), empezaremos por referirnos a los artefactos que estan en local y terminaremos explicando los artefactos que usamos en el Cloud.
 
 - **Codigo fuente de Decide:** es la carpeta local en la que se encuentra nuestro código fuente almacenado dentro de nuestro equipo.
 - **Entorno de desarrollo con Docker:** Con este entorno tendríamos una de las formas para ejecutar nuestro código en local. Este entorno de desarrollo se utilizaría tal y como se explica en el apartado "Entorno de desarrollo" de este documento.
