@@ -89,6 +89,18 @@ El tablero contendrá las siguiente columnas para organizar las incidencias:
 
 - Archived: Contiene las incidencias que no se han podido implementar o se ha decidido no implementar.
 
+### Tareas principales realizadas
+
+Aunque todas las tareas principales y segundarias se encuentran detalladas en las columnas de nuestro tablero kanban, detallamos las principales tareas que se han llevado a cabo en nuestro proyecto a modo de interaciones funcionales.
+
+**1.** **Implementación de una base de datos no relacional MongoDB:** Se ha realizado la implementación de una base de datos MongoDB unicamente en el sub-sistema de almacenamiento de votos. Ahora, los votos se almacenan en una base de datos MongoDB, mientras que los demas datos de nuestro sistema siguen almacenandose en una base de datos PostgreSQL. Funcionalidad implementada por [Joaquín Pérez](https://github.com/joaquinperez94). [Link de la incidencia](https://github.com/danhidsan/decide-ganimedes-almacenamiento/issues/19)
+
+**2.** **Realización de backups de las votaciones:** Se ha implementando una funcionalidad en la interfaz de administración de Django mediante la cual, es posible descargar un zip con la votaciones que se han seleccionado en el listado de las mismas. Funcionalidad implementada por [Daniel Hidalgo](https://github.com/danhidsan). [Link de la incidencia](https://github.com/danhidsan/decide-ganimedes-almacenamiento/issues/1)
+
+**3.** **Cambios necesarios en la API para implementar un panel de control en tiempo de votación:** Acordamos con el sub-sistema de visualización los cambios que eran necesarios en nuestra API con el fin de poder implementar el panel de administración mencionado. Se han implementado varias llamadas nuevas a nuestra API que proporcionan los datos necesarios al sub-sistema de visualización. Funcionalidad implementada por [Joaquín Pérez](https://github.com/joaquinperez94). [Link de la incidencia](https://github.com/danhidsan/decide-ganimedes-almacenamiento/issues/3)
+
+**4.** **Implementación de la votación múltiple en el sistema:** Desde el sub-sistema de cabina de votación se nos comunicó que era necesario un cambio en nuestra API para desarrollar esta funcionalidad. Dicho cambio consistía en hacer que fuera posible el almacenamiento de varios votos de forma simultanea. Funcionalidad implementada por [Daniel Hidalgo](https://github.com/danhidsan). [Link de la incidencia](https://github.com/danhidsan/decide-ganimedes-almacenamiento/issues/20)
+
 ## 5. Entorno de desarrollo
 
 Como el entorno de trabajo de los integrantes del equipo de trabajo es algo mas gusto de cada desarrollador, hemos propuesto diferentes alternativas en las herramientas a utilizar.
