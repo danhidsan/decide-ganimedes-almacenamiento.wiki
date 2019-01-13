@@ -53,14 +53,27 @@ Las copias de seguridad de base de datos también son un punto muy importante en
 
 Decide Ganimedes Almacenamiento es una aplicación web desarrollada en lenguaje Python bajo el framework de Django enfocado a realizar votaciones. La aplicación se constituye por varios módulos independientes interconectados entre sí.
 ![image](https://i.imgur.com/jlC7VmX.jpg)
--Base: Implementa funcionalidades comunes.
--Authentication: Mediante el que los usuarios pueden autenticarse.
--Census: Relacionado con el módulo de authentication y guarda quién puede votar y quién ha votado.
--Voting: Implementa la definición de las votaciones.
--Booth: Cabina de votación donde entrará el votante para emitir su voto.
--Mixnet: Encargada de la parte de criptografía.
--Postprocesado: Con los números obtenidos en el recuento se genera un resultado coherente.
--Visualización: Visualizador de los datos emitidos por postprocesado.
+
+- Base: Implementa funcionalidades comunes.
+- Authentication: Mediante el que los usuarios pueden autenticarse.
+- Census: Relacionado con el módulo de authentication y guarda quién puede votar y quién ha votado.
+- Voting: Implementa la definición de las votaciones.
+- Booth: Cabina de votación donde entrará el votante para emitir su voto.
+- Mixnet: Encargada de la parte de criptografía.
+- Postprocesado: Con los números obtenidos en el recuento se genera un resultado coherente.
+- Visualización: Visualizador de los datos emitidos por postprocesado.
+
+### Principales cambios realizados
+
+Aunque todas las tareas principales y segundarias se encuentran detalladas en las columnas de nuestro tablero kanban, detallamos las principales tareas que se han llevado a cabo en nuestro proyecto a modo de interaciones funcionales.
+
+**1.** **Implementación de una base de datos no relacional MongoDB:** Se ha realizado la implementación de una base de datos MongoDB unicamente en el sub-sistema de almacenamiento de votos. Ahora, los votos se almacenan en una base de datos MongoDB, mientras que los demas datos de nuestro sistema siguen almacenandose en una base de datos PostgreSQL. Funcionalidad implementada por [Joaquín Pérez](https://github.com/joaquinperez94). [Link de la incidencia](https://github.com/danhidsan/decide-ganimedes-almacenamiento/issues/19)
+
+**2.** **Realización de backups de las votaciones:** Se ha implementando una funcionalidad en la interfaz de administración de Django mediante la cual, es posible descargar un zip con la votaciones que se han seleccionado en el listado de las mismas. Funcionalidad implementada por [Daniel Hidalgo](https://github.com/danhidsan). [Link de la incidencia](https://github.com/danhidsan/decide-ganimedes-almacenamiento/issues/1)
+
+**3.** **Cambios necesarios en la API para implementar un panel de control en tiempo de votación:** Acordamos con el sub-sistema de visualización los cambios que eran necesarios en nuestra API con el fin de poder implementar el panel de administración mencionado. Se han implementado varias llamadas nuevas a nuestra API que proporcionan los datos necesarios al sub-sistema de visualización. Funcionalidad implementada por [Joaquín Pérez](https://github.com/joaquinperez94). [Link de la incidencia](https://github.com/danhidsan/decide-ganimedes-almacenamiento/issues/3)
+
+**4.** **Implementación de la votación múltiple en el sistema:** Desde el sub-sistema de cabina de votación se nos comunicó que era necesario un cambio en nuestra API para desarrollar esta funcionalidad. Dicho cambio consistía en hacer que fuera posible el almacenamiento de varios votos de forma simultanea. Funcionalidad implementada por [Daniel Hidalgo](https://github.com/danhidsan). [Link de la incidencia](https://github.com/danhidsan/decide-ganimedes-almacenamiento/issues/20)
 
 ## 4. Planificación del proyecto
 
@@ -89,17 +102,13 @@ El tablero contendrá las siguiente columnas para organizar las incidencias:
 
 - Archived: Contiene las incidencias que no se han podido implementar o se ha decidido no implementar.
 
-### Tareas principales realizadas
+### Planificación de los entregables
 
-Aunque todas las tareas principales y segundarias se encuentran detalladas en las columnas de nuestro tablero kanban, detallamos las principales tareas que se han llevado a cabo en nuestro proyecto a modo de interaciones funcionales.
+**Milestone 1:** Se deben haber definido todos los cambios funcionales que queremos realizar sobre nuestro sub-sistema. Además en caso de que sea posible entragar algún cambio funcional de los que se han propuesto.
 
-**1.** **Implementación de una base de datos no relacional MongoDB:** Se ha realizado la implementación de una base de datos MongoDB unicamente en el sub-sistema de almacenamiento de votos. Ahora, los votos se almacenan en una base de datos MongoDB, mientras que los demas datos de nuestro sistema siguen almacenandose en una base de datos PostgreSQL. Funcionalidad implementada por [Joaquín Pérez](https://github.com/joaquinperez94). [Link de la incidencia](https://github.com/danhidsan/decide-ganimedes-almacenamiento/issues/19)
+**Milestone 2:** Entregar practicamente todos los cambios funcionales propuesto en el Milestone 1 y planificar en caso de que hiciera falta, mas cambios funcionales al sistema.
 
-**2.** **Realización de backups de las votaciones:** Se ha implementando una funcionalidad en la interfaz de administración de Django mediante la cual, es posible descargar un zip con la votaciones que se han seleccionado en el listado de las mismas. Funcionalidad implementada por [Daniel Hidalgo](https://github.com/danhidsan). [Link de la incidencia](https://github.com/danhidsan/decide-ganimedes-almacenamiento/issues/1)
-
-**3.** **Cambios necesarios en la API para implementar un panel de control en tiempo de votación:** Acordamos con el sub-sistema de visualización los cambios que eran necesarios en nuestra API con el fin de poder implementar el panel de administración mencionado. Se han implementado varias llamadas nuevas a nuestra API que proporcionan los datos necesarios al sub-sistema de visualización. Funcionalidad implementada por [Joaquín Pérez](https://github.com/joaquinperez94). [Link de la incidencia](https://github.com/danhidsan/decide-ganimedes-almacenamiento/issues/3)
-
-**4.** **Implementación de la votación múltiple en el sistema:** Desde el sub-sistema de cabina de votación se nos comunicó que era necesario un cambio en nuestra API para desarrollar esta funcionalidad. Dicho cambio consistía en hacer que fuera posible el almacenamiento de varios votos de forma simultanea. Funcionalidad implementada por [Daniel Hidalgo](https://github.com/danhidsan). [Link de la incidencia](https://github.com/danhidsan/decide-ganimedes-almacenamiento/issues/20)
+**Milestone 3:** Entrega de todos los cambios funcionales propuestos durante la realización del proyecto.
 
 ## 5. Entorno de desarrollo
 
