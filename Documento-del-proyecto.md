@@ -490,14 +490,20 @@ Sólo quedaría que nuestro coordinador aceptase este pull request para así sub
 ## 13. Conclusiones y trabajo futuro
 
 Como conclusiones por parte de los integrantes del grupo de trabajo durante el desarrollo podemos decir que:
-* Nunca hemos tenido que gestionar código de manera organizada y siguiendo unas pautas, es por ello que al principio nos costó dejar los hábitos de malas prácticas adoptados durante todos estos años en la carrera.
-* El nivel de git de la mayoría de los integrantes era nulo, siempre se había trabajado con herramientas visuales la gestión de código, por tanto,se ha encontrado la dificultad en, una vez realizada la mejora de un método,subirla a gitHub mediante la herramienta git.
-* Nunca habíamos trabajado en un proyecto ya desarrollado y que no fuera por nosotros,y tampoco en la tecnología django, entonces se han necesitado muchas horas de trabajo a la lectura de documentación acerca de django y sobre todo en entender como funcionaba el sistema decide.
-* Todos los integrantes ya hemos realizado trabajos en grupos prácticamente desde primer curso del grado, entonces no nos ha resultado complicado gestionarnos y comunicarnos entre nosotros.
 
-Como trabajo futuro se propone la realización de las siguientes funcionalidades:
-* Integración por completo en el sistema de una base de datos NoSQL como es mongoDB. 
-* Enviar notificación al usuario cuando se almacene su voto. (No realizada por falta de tiempo).  
+- Nunca hemos tenido que gestionar código de manera organizada y siguiendo unas pautas, es por ello que al principio nos costó dejar los hábitos de las malas prácticas adoptados durante todos los años del grado.
+- El nivel en herramientas como Git de la mayoría de los integrantes era casi nulo, siempre se había trabajado con herramientas visuales para la gestión del código, por tanto ha sido dificil la adaptación al uso de consola de comandos, que es lo mas recomendado para hacer uso Git.
+- Nunca se había trabajado por parte de algunos integrantes del equipo, en un proyecto ya desarrollado y ademas con Django. Por tanto, han sido necesarias muchas horas de investigación tanto para saber como funciona el código ya desarrollado de Decide como para aprender Django.
+- Todos los integrantes del equipo de trabajo tenemos ya un buen hábito de trabajo en equipo a raíz de todos los años en el grado, por lo que ha sido bastante fácil comunicarnos entre nosotros.
+- Se han cogido habítos para ponerse de acuerdo con diferentes grupos de trabajo, ya que ha sido necesaria la integración con funcionalidades de otro sub-sistema de Decide.
+- Hemos aprendido a trabajar de manera mas autonóma, investigando y tomando nuestras propias decisiones siempre siguiendo las pautas mínimas que se nos indica desde la asignatura. 
+
+Como trabajo futuro se propone la implementación de las siguientes funcionalidades:
+
+- Implementación de MongoDB en el sistema completo.
+- Enviar notificación al usuario cuando se almacene su voto.  
     [Link Issue](https://github.com/danhidsan/decide-ganimedes-almacenamiento/issues/13)
-* Comparte tu voto por las redes sociales. (No realizada por falta de tiempo).   
+- Comparte tu voto por las redes sociales.
     [Link Issue](https//github.com/danhidsan/decide-ganimedes-almacenamiento/issues/17)
+- Despliegue del sistema Decide en una instancia EC2 de Amazon AWS.
+- Automatización del Despliegue en Amazon con Docker y herramientas de CI como pueden ser Travis CI, GitLab CI o Jenkins.
