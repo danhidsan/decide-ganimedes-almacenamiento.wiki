@@ -77,17 +77,36 @@ Una vez sabíamos qué implicación tenía cada integrante, el reparto de tareas
 
 
 ## 5. Entorno de desarrollo
-El entorno de desarrollo elegido ha sido PyCharm 2018.3 (Professional Edition) en la build #PY-183.4284.139 con la licencia de la Universidad de Sevilla.
-* [PyCharm 2018](https://www.jetbrains.com/pycharm/download/download-thanks.html)
+Como el entorno de trabajo de los integrantes del equipo de trabajo es algo mas gusto de cada desarrollador, hemos propuesto diferentes alternativas en las herramientas que hemos utilizado.
 
-En cuanto a los sistemas operativos:
+### Sistema operativo
+Los diferentes sistemas operativos que hemos utilizado en el proyecto se detallan en la tabla de abajo:
 
 | Integrante        | Sistema Operativo |
 | ----------------- | ----------------- |
-| [Hidalgo Sánchez Noriega, Daniel](https://github.com/danhidsan)            | macOS High Sierra 10.13.6 |
+| [Hidalgo Sánchez Noriega, Daniel](https://github.com/danhidsan)            | macOS Mojave 10.14.2 |
 | [Rodríguez Pérez Jośe Joaquín](https://github.com/joaquinperez94)          | Kubuntu 18.10              |
 | [Jiménez Vega María](https://github.com/marjimveg1)         | Ubuntu 18.04.1 LTS              |
 | [RGarcía Gallego Júlia](https://github.com/julgargal)         | Ubuntu 18.04.1 LTS              |
+
+### Entorno de ejecución en local
+La ejecución del código de Decide mientras este se encontraba en desarrollo se ha podido hacer de dos formas a elegir por el desarrollador, ejecutando un entorno de desarrollo con Docker o simplemente usando el entorno de ejecución que te proporciona Django. A continuación detallamos los dos entornos comentados:
+
+#### Entorno de ejecución con Docker
+Durante el comienzo del proyecto algunos integrantes del grupo tuvieron bastantes problemas para instalar y ejecutar las herramientas necesarias para ejecutar el sistema Dicide. Para solucionar esta problemática se decidió crear un entorno de desarrollo en Docker con docker-compose. De esta formar, con solo ejecutar un comando, los integrantes del equipo de desarrollo podían tener los diferentes componentes necesarios para ejecutar Decide instalados y ejecutados en el momento, sin tener que preocuparse de instalarlos y configurarlos uno a uno.
+
+Como este entorno de desarrollo iba a ser utilizada a elección del desarrollador, no se ha incluido en el repositorio de código de Decide, con el fin de evitar conflictos a la hora de integrarnos con los demas grupos. Por tanto, se decidió subir el entorno a un repositorio a parte llamado [decide-docker-dev-enviroment](https://github.com/danhidsan/decide-docker-dev-enviroment).
+
+![Repositorio Entorno de desarrollo](./images/docker-dev.png)
+
+Este repositorio se compone de dos ficheros:
+
+- **Dockerfile:** El fichero Dockerfile es el encargado de la construcción de la imagen de Decide, instalando todas las dependencias necesarias.
+- **docker-compose.yml:** Para la ejecución de nuestro sistema de decide era necesario la ejecución de dos bases de datos, a parte de la ejecución del código fuente. Con el fín de no estar gestionando cada imagen y cada contenedor por separado, se decidió utilizar docker compose, de forma que podíamos orquestar los contenedores necesarios de una forma mas simple.
+- **README.md:** En este documento se detallará información de ejecución de los contenedores y de estructura de los ficheros comentados anteriormente.
+
+#### Entorno de ejecución con Django
+
 
 ###  Instalación PyCharm 2018.3 (Professional Edition)
 Para la instalación de PyCharm seleccionamos download en el link de descarga [Link Descarga](https://www.jetbrains.com/pycharm/download/#section=linux) de la versión profesional como se ve en la imágen:
