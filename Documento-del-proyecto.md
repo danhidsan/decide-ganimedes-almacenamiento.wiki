@@ -233,7 +233,7 @@ Una vez instalado podemos comprobar que este correctamente funcionando con el co
 
     systemctl status mongodb
 
--Debería de salirnos por pantalla:  
+Debería de salirnos por pantalla:  
 ```
 ● mongodb.service - An object/document-oriented database
    Loaded: loaded (/lib/systemd/system/mongodb.service; enabled; vendor preset: enabled)
@@ -251,8 +251,20 @@ dic 28 15:31:35 joaquin-SATELLITE-L850-1RZ systemd[1]: Started An object/documen
     mongo --eval 'db.runCommand({ connectionStatus: 1 })'
 
 **3.** Instalamos interfaz gráfica
-*
-https://robomongo.org/download
+Descargamos robo3T desde su pagina oficial.
+
+    [https://robomongo.org/download](url)
+
+Una vez descargado dentro de la carpeta bin ejecutamos el programa **robo3t** haciendo doble click.
+La primera vez que lo abrimos tendremos que crear la conexión con los datos:
+* Name: localhost
+* Address: localhost:27017
+
+![imagen](https://i.imgur.com/J46A938.png)
+
+Cuando ya tenemos creada la conexión deberemos de crear nuestra base de datos en mongoDB. Click derecho sobre localhost y seleccionamos **Create Database** y donde tendremos que especificar solo el nombre de la base de datos. Como nombre ponemos **mongo**.
+
+**4.** Instalamos conector djongo.
 
 ## 13. Conclusiones y trabajo futuro
 Como conclusiones por parte de los integrantes del grupo de trabajo durante el desarrollo podemos decir que:
